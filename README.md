@@ -24,7 +24,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 
 [下载阅读版 PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) · [构建记录](dist/build-info-reading.json)
 
-2026 年 11 月 15 日阅读版：266 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
+2026 年 11 月 15 日阅读版：267 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
 
 ## Full-book Polish / 全书润色
 
@@ -35,6 +35,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 - 改正原稿大量错译、漏译和增译（逐章记录见 [logs/polish/](logs/polish/)）；原书事实错误照原书译出，另加校注；作者着重（原书斜体）统一为加粗。
 - 三道独立复核：对照原文找改偏、终审实质错译并逐条核对不在台账里的马恩列斯毛等引文、中文通读校对（记录见 [logs/review/](logs/review/)）。核不到原文的引文一律改为据英文译出，不保留凭记忆写的中文。
 - `tools/polish_guard.py` 对比润色前版本，保证段落、注号和已恢复的中文原文引文不出错；仍待定的问题汇总在 [logs/polish/OPEN.md](logs/polish/OPEN.md)。
+- 随后由 Claude 亲手逐章重改行文（规则见 [logs/prose_rules.md](logs/prose_rules.md)），对照 GPT 原稿、上一版润色稿和英文，拆长从句、去翻译腔和括注，保留全部改错、注释和恢复的引文。按 `tools/style_lint.py` 统计，全书超过 45 字的长句，GPT 原稿 655 句，上一版润色稿 734 句，现在 179 句，剩下的多是引文串联和名单罗列；括注从上一版的 469 处减到 50 处，留下的主要是外文缩写。
 
 2026 年 10 月 15 日的前一轮校读记录见[polish/2026-10-15.md](polish/2026-10-15.md)。
 
