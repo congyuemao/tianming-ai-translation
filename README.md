@@ -24,7 +24,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 
 [下载阅读版 PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) · [构建记录](dist/build-info-reading.json)
 
-2026 年 11 月 15 日阅读版：267 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
+2026 年 11 月 15 日阅读版：266 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
 
 ## Full-book Polish / 全书润色
 

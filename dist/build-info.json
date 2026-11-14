@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "78887d1f132183578a7f4cbb54b3256aa0f51309",
+  "sourceCommit": "4c8354c14b977ae30e265cd4587aacb4e372b5a5",
   "buildDate": "2026-11-15",
   "edition": "annotated",
   "citationAudit": {
@@ -248,7 +248,7 @@
       "number": "",
       "chapterNumber": null,
       "kind": "chapter",
-      "sha256": "d705598937c7a964b0acdecb1f8fe5dc46a360f7aca1fc2252c96ee1b7ed6a53"
+      "sha256": "f4d97a24a02215a90cffb5fcb6b982dfd4efadbbc4893f58e0e5ed6a5914fa76"
     }
   ],
   "removedLeadingTitleEchoes": [],
