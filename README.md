@@ -35,7 +35,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 - 改正原稿大量错译、漏译和增译（逐章记录见 [logs/polish/](logs/polish/)）；原书事实错误照原书译出，另加校注；作者着重（原书斜体）统一为加粗。
 - 三道独立复核：对照原文找改偏、终审实质错译并逐条核对不在台账里的马恩列斯毛等引文、中文通读校对（记录见 [logs/review/](logs/review/)）。核不到原文的引文一律改为据英文译出，不保留凭记忆写的中文。
 - `tools/polish_guard.py` 对比润色前版本，保证段落、注号和已恢复的中文原文引文不出错；仍待定的问题汇总在 [logs/polish/OPEN.md](logs/polish/OPEN.md)。
-- 随后由 Claude 亲手逐章重改行文（规则见 [logs/prose_rules.md](logs/prose_rules.md)），对照 GPT 原稿、上一版润色稿和英文，拆长从句、去翻译腔和括注，保留全部改错、注释和恢复的引文。按 `tools/style_lint.py` 统计，全书超过 45 字的长句，GPT 原稿 655 句，上一版润色稿 734 句，现在 179 句，剩下的多是引文串联和名单罗列；括注从上一版的 469 处减到 50 处，留下的主要是外文缩写。
+- 随后由 Claude 亲手逐章重改行文（规则见 [logs/prose_rules.md](logs/prose_rules.md)），对照 GPT 原稿、上一版润色稿和英文，拆长从句、去翻译腔和括注，保留全部改错、注释和恢复的引文。按 `tools/style_lint.py` 统计，全书超过 45 字的长句，GPT 原稿 655 句，上一版润色稿 734 句，第一轮手改后 179 句，剩下的多是引文串联和名单罗列；括注从上一版的 469 处减到 50 处，留下的主要是外文缩写。2026 年 11 月 27 日起又以《卡尔·马克思的革命思想》《列宁传》两部译本为范例，整书第二遍重写行文，改成口语化的中文议论文笔调（规则见 logs/prose_rules.md“第二轮”），长句 207 句、括注 43 处。
 
 2026 年 10 月 15 日的前一轮校读记录见[polish/2026-10-15.md](polish/2026-10-15.md)。
 
