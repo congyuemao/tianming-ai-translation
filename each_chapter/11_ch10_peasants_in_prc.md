@@ -76,7 +76,7 @@
 
 这些活动有多要紧？按说，农村“副业”在村里的经济中只是边角料，可有些报道表明，情况并不总是这样。举个例子，农村干部对自家企业赚钱表示不安：“我们生产和销售的变压器开关并没有列入国家计划。我们到处跑，找市场、签合同；原材料自己生产；有些产品还替别人加工。当然，这对国家计划有影响。我们得想一想，这种副业生产方式究竟是社会主义的还是资本主义的”。[40]
 
-挨批的那些做法，大多只让较富的生产队、大队和农户得了好处。穷人的日子，不管在“右”的阶段还是“左”的阶段，都没有起色，那些长期亏空、常常入不敷出的人更是如此。1975年底，广东一些穷村子写信给香港的亲属借钱，说农村干部正在搞逼债运动。一封信诉苦说：“还不起债的，就得卖掉自行车、手表、缝纫机、值钱的家什，甚至猪崽来还债。这个运动在干部领导下搞得很猛，谁也不敢反对”【原文待核】。[41]
+挨批的那些做法，大多只让较富的生产队、大队和农户得了好处。穷人的日子，不管在“右”的阶段还是“左”的阶段，都没有起色，那些长期亏空、常常入不敷出的人更是如此。1975年底，广东一些穷村子写信给香港的亲属借钱，说农村干部正在搞逼债运动。一封信诉苦说：“还不起债的，就得卖掉自行车、手表、缝纫机、值钱的家什，甚至猪崽来还债。这个运动在干部领导下搞得很猛，谁也不敢反对”。[41]
 
 在政权眼里，农民是中国的替罪羊。文化大革命以后的几年里，报刊常常引毛的话，说国家的困难要由农民负责。引得最多的是1963年的一段话：“就其本身是小私有者一面而言，则他们是个人主义的，更重要的是由于他们的劳动条件和劳动方式是落后的生产工具，分散经营，眼界不广，见闻不多。”[42]
 
@@ -138,7 +138,7 @@
 38. Radio broadcasts, Hubei 11, 24 February and 2 March 1975, Gansu, 16 February 1975, Jiangsu, 16 February 1975, in *Current Scene* XIII, 3-4, March-April 1975.
 39. Secretary of a County Party Committee，转引自 Changchun radio (Kirin), 28 July 1975, *SWB* 4973/BII/8. 校注：已核BBC记录[FE/4973/BII/8](../reference%20check/sources/BBC-SWB-FE4973-BII8-1975-08-05.pdf)及[第9页续文](../reference%20check/sources/BBC-SWB-FE4973-BII9-1975-08-05.pdf)，刊于1975年8月5日，条目题为“Kirin County Allows Small Farm Plots ‘at Present Stage’”，来源注明长春吉林电台1975年7月28日1130 GMT。原注只列起始的第8页；“社会主义经济的补充部分”和“挫伤群众……积极性，破坏生产力的发展”两处的英文都在第9页上部，仍属吉林的报道，下面才是另起的甘肃报道。引文据原书英文译出，不是中文广播原话；[英文摘句与对照](../reference%20check/sources/BBC-FE4973-Kirin-1975-comparison.md)另存。
 40. Liu Cheng-sung, of Niulantaotzu production brigade, Wuchiang County, Hebei, Shihchiachuang radio, Hebei, 18 August 1975, *SWB* 4989/BII/10, 23 August 1975. 校注：已核BBC记录[FE/4989/BII/10](../reference%20check/sources/BBC-SWB-FE4989-BII10-1975-08-23.pdf)及[第11页续文](../reference%20check/sources/BBC-SWB-FE4989-BII11-1975-08-23.pdf)，刊于1975年8月23日，条目题为“Hopei Brigade Halts Erroneous Sideline Production”，来源注明石家庄河北电台1975年8月18日1100 GMT。第10页Liu Cheng-sung一段与正文所引全文对应；第11页上部是这篇河北报道的末尾，附有8月18日《河北日报》编者按，接着另起贵州的报道。引文按原书所引范围据英文译出，不是中文广播原话；人名、大队名的汉字写法未能核实，保留罗马字。参[英文摘句与对照](../reference%20check/sources/BBC-FE4989-Hopei-1975-comparison.md)。
-41. *Ming Pau*, 23 December 1975, in *Translations of PRC* 299, *JPRS* 63125, 21 January 1976, pp.9-10.
+41. *Ming Pau*, 23 December 1975, in *Translations of PRC* 299, *JPRS* 63125, 21 January 1976, pp.9-10. 校注：原书注的日期和编号有误。据 HathiTrust 公开全文本，这篇报道载《明报》1974年12月23日第1版，英译载 *Translations on People's Republic of China* 第299期，即 *JPRS* 63925（1975年1月21日），第9—10页，英译题为 Movement To Clear All Debts Underway in Chinese Communes（[第9页](https://babel.hathitrust.org/cgi/pt?id=coo.31924113135424&seq=54)）。因此正文的“1975年底”也应是1974年底，这里照原书译出。报道说，公社借年终结算清收社员历年欠款，不少香港居民接到内地亲属来信要钱还债；引语在第10页，与原书所引一致。《明报》中文原文未见，引语据英文译出。
 42. 13 December 1963, in *Mao Papers*, p.88；另参 *Miscellany II*, p.252. 中文引文据《毛泽东思想万岁》所收[《谦虚——戒骄》录文](https://www.marxists.org/chinese/maozedong/1968/5-048.htm)（1963年12月13日）第六条。原文说的是“小生产者”，前半句先肯定他们作为劳动者的优点，原书只引了后半。Miscellany II 第252页未核。
 43. 这一点由 *Kuang-ming RB*, 17 April 1975, *SCMP* 5845, 5 May 1975 提出；另参 Shih Ta, *RMRB*, 3 April 1975, *SCMP* 5844, 2 May 1975, and *Kuang-ming RB*, 19 May 1975, *SCMP* 75-23, 2-6 January 1976.
 44. *RMRB*, 14 April 1975, *SCMP* 5841, 29 April 1975. 中文引文据[《搞好计划生育 解放妇女劳力》（1975-04-14）](https://cn.govopendata.com/renminribao/1975/04/14/3/)核校。原书英文作 Nanjing county（南京县），中文报道明确是河北省南宫县，正文据中文改正。
