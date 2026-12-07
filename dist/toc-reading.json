@@ -149,7 +149,7 @@
     "shortTitle": "毛泽东思想在海外",
     "number": "第16章",
     "kind": "chapter",
-    "page": 214
+    "page": 213
   },
   {
     "id": "sec-21-18-ch17-modern-capitalism-bourgeois-revolution",
@@ -157,7 +157,7 @@
     "shortTitle": "现代资本主义与资产阶级革命",
     "number": "第17章",
     "kind": "chapter",
-    "page": 231
+    "page": 230
   },
   {
     "id": "sec-22-19-ch18-soviet-union-new-class",
@@ -165,7 +165,7 @@
     "shortTitle": "苏联与新阶级的兴起",
     "number": "第18章",
     "kind": "chapter",
-    "page": 240
+    "page": 239
   },
   {
     "id": "sec-23-20-ch19-mao-zedong-thought",
@@ -173,7 +173,7 @@
     "shortTitle": "毛泽东思想",
     "number": "第19章",
     "kind": "chapter",
-    "page": 252
+    "page": 251
   },
   {
     "id": "sec-24-21-retrospect",
@@ -181,6 +181,6 @@
     "shortTitle": "回顾",
     "number": "",
     "kind": "chapter",
-    "page": 263
+    "page": 262
   }
 ]

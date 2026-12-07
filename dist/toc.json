@@ -125,7 +125,7 @@
     "shortTitle": "民主",
     "number": "第12章",
     "kind": "chapter",
-    "page": 202
+    "page": 201
   },
   {
     "id": "sec-17-14-ch13-national-independence",
@@ -133,7 +133,7 @@
     "shortTitle": "民族独立",
     "number": "第13章",
     "kind": "chapter",
-    "page": 218
+    "page": 217
   },
   {
     "id": "sec-18-15-ch14-theory",
@@ -141,7 +141,7 @@
     "shortTitle": "理论",
     "number": "第14章",
     "kind": "chapter",
-    "page": 240
+    "page": 239
   },
   {
     "id": "sec-19-16-ch15-foreign-policy",
@@ -149,7 +149,7 @@
     "shortTitle": "外交政策",
     "number": "第15章",
     "kind": "chapter",
-    "page": 253
+    "page": 252
   },
   {
     "id": "sec-20-17-ch16-mao-zedong-thought-abroad",
@@ -157,7 +157,7 @@
     "shortTitle": "毛泽东思想在海外",
     "number": "第16章",
     "kind": "chapter",
-    "page": 278
+    "page": 277
   },
   {
     "id": "sec-21-18-ch17-modern-capitalism-bourgeois-revolution",
@@ -165,7 +165,7 @@
     "shortTitle": "现代资本主义与资产阶级革命",
     "number": "第17章",
     "kind": "chapter",
-    "page": 296
+    "page": 295
   },
   {
     "id": "sec-22-19-ch18-soviet-union-new-class",
@@ -173,7 +173,7 @@
     "shortTitle": "苏联与新阶级的兴起",
     "number": "第18章",
     "kind": "chapter",
-    "page": 306
+    "page": 305
   },
   {
     "id": "sec-23-20-ch19-mao-zedong-thought",
@@ -181,7 +181,7 @@
     "shortTitle": "毛泽东思想",
     "number": "第19章",
     "kind": "chapter",
-    "page": 319
+    "page": 318
   },
   {
     "id": "sec-24-21-retrospect",
@@ -189,6 +189,6 @@
     "shortTitle": "回顾",
     "number": "",
     "kind": "chapter",
-    "page": 332
+    "page": 331
   }
 ]
