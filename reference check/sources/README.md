@@ -639,3 +639,14 @@ CCRD原始网页SHA-256为 `9cfa461f0144ff70439e3f68267075b0ef9a97725e9de02d8eeb
 目读刊页1、2、4、5、7—11、15—17、27—28，归档14张整页图；另存Harris刊页123—126、128共5张对照页。8条升部分核实，周恩来09-16补完整页，财贸制度5条仅补书目，09-31仍未命中。已注明politics in command为本刊作者评论及写信／大字报引句实际转引文汇报1967-02-19；英文转引不称中文原话。
 
 详见[逐句对照](Current-Scene-1968-VI-5-comparison.md)、[证据及哈希](round45-evidence.json)及[本轮报告](../2026-10-16-round45.md)。累计参考PDF56份。Current Scene已到件，不再重复索取。
+
+## 第四十七轮新增
+
+用户购得张刃选编《〈中国工人〉文选（1950—1960）》下卷（中国工人出版社，2024年10月第1版第1次印刷，ISBN 978-7-5008-8344-9）后拍照提供，非1957年原刊：
+
+- [ZhongguoGongren-Wenxuan-2024-CIP.jpg](ZhongguoGongren-Wenxuan-2024-CIP.jpg)：版权页及CIP数据。
+- [LiChun-1957-Wenxuan-p75.jpg](LiChun-1957-Wenxuan-p75.jpg)：李椿《为什么要扩大企业管理中的民主》篇名、署名。
+- [LiChun-1957-Wenxuan-p76.jpg](LiChun-1957-Wenxuan-p76.jpg)：目标句“职工代表大会也就慢慢变成了领导干部的讲台”。
+- [LiChun-1957-Wenxuan-p79.jpg](LiChun-1957-Wenxuan-p79.jpg)：篇末出处“1957年3月《中国工人》第六期”。
+
+SHA-256 见[第四十七轮台账](../2026-12-08-round47.json)记录10-32。
