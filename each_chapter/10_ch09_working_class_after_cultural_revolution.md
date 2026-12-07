@@ -1,6 +1,6 @@
 # 第9章 文化大革命之后的工人阶级
 
-文化大革命以后，政府着手恢复劳动纪律，又一次想建立一种总起来可以叫作“高生产率、低工资”的经济。口号又成了“争分夺秒，加快社会主义建设”【原文待核】。[1]谁嫌活儿累，谁就自动被扣上“资产阶级”的帽子，[2]因为“热爱劳动，是无产阶级和一切劳动人民固有的美德”。[3]
+文化大革命以后，政府着手恢复劳动纪律，又一次想建立一种总起来可以叫作“高生产率、低工资”的经济。口号又成了“争分夺秒，加快社会主义建设”。[1]谁嫌活儿累，谁就自动被扣上“资产阶级”的帽子，[2]因为“热爱劳动，是无产阶级和一切劳动人民固有的美德”。[3]
 
 鞍山第一初轧厂，是中国最大的钢铁联合企业里最大的初轧厂。厂里的干部号召工人“分秒必争，多出钢材”【原文待核】。[4]为此还树了一个榜样：一位老工人顶着轧辊的灼人高温，换下了一颗松动的螺栓。他没有让整条生产线停下来，等设备凉了再修。工人的安全显然不是头一条考虑。在煤炭行业，工时也不是。煤矿是在“党的十届二中全会和四届人大精神”鼓舞下超额完成指标的：“今年春节期间，多数煤矿破旧俗，立新风，坚持生产。……不少青年工人自动推迟婚期，或者结婚不休假，争先恐后地下井参加劳动”。[5]
 
@@ -80,7 +80,7 @@
 
 工人反抗的形式多种多样：抵制减薪或劳动条件恶化，不服从劳动纪律，违反法律或厂规，包括没经批准就调换工作或迁居。再往前一步，就是直接反抗：怠工，公开罢工，拒绝干活，拒不服从指挥或调动，甚至冲击工厂、攻击经理。制裁手段同样从轻到重。轻的有训诫，干部通过大字报或群众大会公开批评，再从工资里扣罚款、取消工龄或降级；重的是下放农村和“再教育”。有时工人还被送进监狱。比如1957年7月，重庆机床厂三名在经理办公室外带头示威的人，以“反革命分子”的罪名被捕。20世纪50年代还设立了劳动改造营，用来“再教育”造反的工人。在极端情况下，甚至动用了死刑。桂林建筑公司罢工期间，干部挨了打；两名罢工领袖受审后被判死刑，其他人被判徒刑。[36]
 
-文化大革命是否带来了质的改变？新宪法的确头一回承认罢工，让它合法化，可实际情况又变了多少？1973年和1974年，当局发起运动，要取消八级工资制以外的一切支付，引发了此起彼伏的反抗，食品短缺也许让困难更重了。1974年和1975年，不断有骚乱、怠工和旷工的报道，尤以煤矿、钢铁业和铁路为多。上海、鞍山、徐州、南昌、广州、武汉等城市，广东、辽宁、江西、黑龙江、陕西等省份，都有这类报道。[37]有些外国观察家甚至把1975年钢产量下降归因于工人抵制取消加班费。黑龙江电台报道说，“派性活动严重干扰和破坏了我们的革命与生产”【原文待核】；有些地方还得出动民兵，保护干部不受那些“蒙蔽”群众的人冲击。军队被派往徐州（江西），还派到了大黄山煤矿。[38]
+文化大革命是否带来了质的改变？新宪法的确头一回承认罢工，让它合法化，可实际情况又变了多少？1973年和1974年，当局发起运动，要取消八级工资制以外的一切支付，引发了此起彼伏的反抗，食品短缺也许让困难更重了。1974年和1975年，不断有骚乱、怠工和旷工的报道，尤以煤矿、钢铁业和铁路为多。上海、鞍山、徐州、南昌、广州、武汉等城市，广东、辽宁、江西、黑龙江、陕西等省份，都有这类报道。[37]有些外国观察家甚至把1975年钢产量下降归因于工人抵制取消加班费。黑龙江电台报道说，“派性活动严重干扰和破坏了我们的革命与生产”；有些地方还得出动民兵，保护干部不受那些“蒙蔽”群众的人冲击。军队被派往徐州（江西），还派到了大黄山煤矿。[38]
 
 不过，1975年最受关注的地方是浙江省的杭州，也许因为毛的夏季别墅就在那里。那里的工厂似乎从1974年初就不安宁。年底，扩充后的省民兵开进市区，在街头执行一种准戒严。可据说民兵自己也分裂成互相争斗的派别；局势严重到火车司机都不肯开车过境，而经过杭州的铁路是连接上海和南方的。结果货运严重延误，直到1975年5月才恢复正常。
 
@@ -104,7 +104,7 @@
 
 ## 注释与引用
 
-1. *NCNA* Beijing, 28 December 1974, *SCMP* S770, 10 January 1974. 校注：原书注69如此。新华社电稿署1974年12月，所列SCMP译刊却署1974年1月，早于电稿，两处年月必有一误。未见SCMP原刊，照录未改。
+1. *NCNA* Beijing, 28 December 1974, *SCMP* S770, 10 January 1974. 校注：原书注69如此。新华社电稿署1974年12月，所列SCMP译刊却署1974年1月，早于电稿，两处年月必有一误。未见SCMP原刊，照录未改。据 HathiTrust 公开全文本 FBIS *Daily Report: People's Republic of China* 1975年1月8日K9页，新华社1974年12月28日北京英文电讯 Peking Workers Drive to Increase Output 说，“Race against time to speed up socialist construction”是北京两千多家厂矿工人的口号（[原页](https://babel.hathitrust.org/cgi/pt?id=coo.31924113127736&seq=345)），电讯日期与原注相合，SCMP 的“1974年”当为1975年之误。《人民日报》1974年12月29日至1975年1月1日第1—4版未见这一口号，中文原话未见，引语据英文译出。
 2. 译注：此句为意译。原文直译为：“凡是觉得工作繁重的人，自动就成了‘资产阶级’，因为‘热爱劳动，是无产阶级和一切劳动人民固有的美德’。”
 3. *To idle and not to idle*, Hsiao Tung, PLA, *RMRB*, 13 January 1969, *SCMP* 4350, January 1969. 中文引文据[《“吃闲饭”和“不吃闲饭”》](https://cn.govopendata.com/renminribao/1969/01/13/4/)核校。
 4. *North-east heavy industrial workers go all out to produce more*, *NCNA* Shenyang, 1 May 1973.
@@ -140,7 +140,7 @@
 34. *Grasp ideology systems and technique*, *RMRB*, 8 October 1971. 中文引文据[《抓思想 抓制度 抓技术：无锡国棉二厂提高产品质量的调查》（1971-10-08）](https://cn.govopendata.com/renminribao/1971/10/08/3/)核校。
 35. *SWB* 4964/BII/9, 25 July 1975；着重号为作者所加。校注：已核[BBC FE/4964/BII/9扫描](../reference%20check/sources/BBC-SWB-FE4964-BII9-1975-07-25.pdf)及[第10页顶部的续文](../reference%20check/sources/BBC-SWB-FE4964-BII10-1975-07-25.pdf)。该条题为“Workers’ Management Groups Reinstated in a Shanghai Factory”，来源为上海市台1975年7月18日0700 GMT广播，报道对象是 Shanghai watch and clock parts factory（上海一家钟表零件厂）。首段与原书引句对应，后文明说由工厂党委挑选工人参与管理。BBC所载是带引文的摘要；引文据原书英文译出，不是中文广播原话。“挑选”加粗，对应原书 selected 的斜体。扫描页眉日期残损，刊日据原注。另见[英文摘句及对照](../reference%20check/sources/BBC-FE4964-Shanghai-1975-comparison.md)。
 36. Hoffman, *The Chinese Worker*, op. cit., Table 5:1, pp.146-7.
-37. Reports, *China News Summary*, Nos.577-8, August 1975；关于陕西，参 *SWB* 4971/BII/8. 校注：已核[FE/4971/BII/8扫描](../reference%20check/sources/BBC-SWB-FE4971-BII8-1975-08-02.pdf)，刊日1975年8月2日，题为“Study Sessions Restore Discipline at Sian Works”，报道西安陕西电台1975年7月26日1300 GMT广播的西安高压开关厂学习班、考勤与劳动纪律，即原注所说“关于陕西”的材料。下文黑龙江电台的引语不在其中，中文原话未见。参[来源对照](../reference%20check/sources/BBC-FE4971-Shensi-1975-comparison.md)。
+37. Reports, *China News Summary*, Nos.577-8, August 1975；关于陕西，参 *SWB* 4971/BII/8. 校注：已核[FE/4971/BII/8扫描](../reference%20check/sources/BBC-SWB-FE4971-BII8-1975-08-02.pdf)，刊日1975年8月2日，题为“Study Sessions Restore Discipline at Sian Works”，报道西安陕西电台1975年7月26日1300 GMT广播的西安高压开关厂学习班、考勤与劳动纪律，即原注所说“关于陕西”的材料。下文黑龙江电台的引语不在其中。这句引语见 HathiTrust 公开全文本 FBIS *Daily Report: People's Republic of China* 1975年8月14日L1页起所载哈尔滨黑龙江省台1975年8月13日普通话广播，是一篇题为 Wage a Resolute Struggle Against Bourgeois Factionalism 的思想评论（作者拼作 Chiang Lan），英译与原书所引一字不差（[原页](https://babel.hathitrust.org/cgi/pt?id=coo.31924113135994&seq=623)）。中文原话未见，据英文译出。参[来源对照](../reference%20check/sources/BBC-FE4971-Shensi-1975-comparison.md)。
 38. 校注：徐州在江苏省，不在江西。原书括注有误，这里照原书译出。
 39. 译注：此句为意译。原文直译为：“春天，党的新任副主席王洪文——文革中驯服上海工人的功劳据说记在他名下——被派到杭州，却没有成功。”
 40. Central Committee and State Council, *Resolutions concerning the problem of Zhejiang province*, 24 July 1975, translated and published, *Issues and Studies*, June 1976, pp.102-5. 校注：正文两处引文据[CCRD所收《中共中央、国务院关于浙江省问题的决定》录文](../reference%20check/sources/Zhejiang-Decision-1975-CCRD-transcription.md)恢复，日期为1975年7月24日。第一处摘自前言第二、三段，中间以省略号连接；第二处在第五项末句，后面还有第六、七项，所以原书说“决议最后说”，指的并不是全文的结尾。录文注明“根据文件的翻印件，翻印者未注明”，没有原件影像。另据 Keith Forster, *The Hangzhou Incident of 1975*（阿德莱德大学博士论文，1985年6月）[第315页注21](../reference%20check/sources/Forster-Hangzhou-1985-p315.png)、[第319页](../reference%20check/sources/Forster-Hangzhou-1985-p319.png)和[第322页](../reference%20check/sources/Forster-Hangzhou-1985-p322.png)，中文刊本见 *Feiqing Yuebao*（《匪情月报》）18:11 (1976), pp.84—85；英译另见 *Chinese Law and Government* 10:1 (1977), pp.8—11，以及 *Issues & Studies* 12:6 (1976), pp.102—105。这些刊本都未见。
