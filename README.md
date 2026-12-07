@@ -14,9 +14,9 @@ This repository keeps the source PDF, chapter-level Markdown drafts, Codex polis
 
 [下载 PDF](dist/天命_马克思与毛泽东在现代中国.pdf) · [HTML 阅读版](dist/mandate_of_heaven_zh.html) · [构建记录](dist/build-info.json)
 
-2026 年 11 月 27 日修订：334 页，160 × 230 mm 开本，配色与字体沿用前版。全书由 Claude 对照英文重新润色并经三道独立复核（见下文），书前新增[译者说明](each_chapter/000_translator_note.md)，引文核查同步至[第四十六轮](reference%20check/2026-11-15-round46.md)。24 个章节文件、669 条章末注释（含校注和译注）及 42 处“原文待核”标记，嵌入字体已补齐新增汉字。
+2026 年 12 月 8 日修订：337 页，160 × 230 mm 开本。封面重新设计，改用1957年钢厂浇铸的历史照片（红黑双色调），并新增封底（照片来源见 [tools/cover/README.md](tools/cover/README.md)）。本版经全文校订（记录见 [logs/review/2026-12-08-proofread/](logs/review/2026-12-08-proofread/README.md)），此后按第三轮文风标准改写行文（第16—19章逐段重写），并对照英文做了总核对（记录见 [logs/review/2026-12-08-source-check/](logs/review/2026-12-08-source-check/README.md)），又通读中文改了病句（[logs/review/2026-12-08-zh-read/](logs/review/2026-12-08-zh-read/README.md)），单姓称呼一律改为全名。引文核查同步至[第五十轮](reference%20check/2026-12-08-round50.md)。24 个章节文件、679 条章末注释（含校注和译注）及 32 处“原文待核”标记。
 
-The modern edition includes a new geometric cover, a compact linked contents page, 27 PDF bookmarks, and linked endnotes. The HTML embeds its fonts and supports both desktop and mobile reading. Download the HTML to read it; GitHub's file page displays its source.
+The modern edition includes a photographic cover and back cover, a compact linked contents page, 27 PDF bookmarks, and linked endnotes. The HTML embeds its fonts and supports both desktop and mobile reading. Download the HTML to read it; GitHub's file page displays its source.
 
 生成时只显示一次章节标题。二级标题的中文数字序号后统一使用顿号。HTML 内嵌字体，可离线阅读；来源材料链接指向 GitHub 归档。
 
@@ -24,7 +24,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 
 [下载阅读版 PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) · [构建记录](dist/build-info-reading.json)
 
-2026 年 11 月 27 日阅读版：264 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
+2026 年 12 月 8 日阅读版：265 页（含封面、封底），与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
 
 ## Full-book Polish / 全书润色
 
@@ -41,7 +41,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 
 ## Citation Audit / 引文核查进度
 
-2026 年 11 月 15 日为[第四十六轮](reference%20check/2026-11-15-round46.md)（政策轮，不新增检索）：用户授权将“英文转引来源已核、中文原话未见”的条目按作者所引英文忠实译出、注明出处并撤标；第45轮记作“已落实”、实为按BBC等英文记录回译的条目也归入此类。固定225条现为 134 处已恢复中文原文、49 处据英文转引或英文记录译出、42 处已检索未落实（保留“原文待核”）。前45轮记录与原刊、页图见[引文核查目录](reference%20check/README.md)和[来源目录](reference%20check/sources/README.md)。
+2026 年 11 月 15 日为[第四十六轮](reference%20check/2026-11-15-round46.md)（政策轮，不新增检索）：用户授权将“英文转引来源已核、中文原话未见”的条目按作者所引英文忠实译出、注明出处并撤标；第45轮记作“已落实”、实为按BBC等英文记录回译的条目也归入此类。固定225条现为 134 处已恢复中文原文、49 处据英文转引或英文记录译出、42 处已检索未落实（保留“原文待核”）。2026 年 12 月 8 日为[第四十七轮](reference%20check/2026-12-08-round47.md)：据用户购得的《〈中国工人〉文选（1950—1960）》下卷，恢复第九章注32 李椿《为什么要扩大企业管理中的民主》的原句，现为 135 处已恢复、49 处据英文译出、41 处保留“原文待核”。同日为[第四十八轮](reference%20check/2026-12-08-round48.md)：在 HathiTrust 公开全文本 SCMM 534 核到第八章注6 张何畏文章的英译，五处据英文译出撤标，现为 135 处已恢复、54 处据英文译出、36 处保留“原文待核”。随后[第四十九轮](reference%20check/2026-12-08-round49.md)在 JPRS 63925 核到第十章注41 的英译并撤标，现为 135、55、35 处。[第五十轮](reference%20check/2026-12-08-round50.md)又在 HathiTrust 公开的 FBIS Daily Report 核到三条广播和电讯的英文记录并撤标，现为 135、58、32 处。前45轮记录与原刊、页图见[引文核查目录](reference%20check/README.md)和[来源目录](reference%20check/sources/README.md)。
 
 ## Workflow / 工作流
 
