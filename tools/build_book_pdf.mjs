@@ -130,7 +130,7 @@ try {
   fs.writeFileSync(path.join(dist,`build-info${suffix}.json`),JSON.stringify({sourceCommit,buildDate:date,edition:reading?'reading':'annotated',citationAudit,pendingMarkers:shownPending,chapters:chapters.map(({body,...c})=>c),removedLeadingTitleEchoes:removedTitles,pageCount:pdfReport.pageCount,format:'160 × 230 mm',paginationStable:true,validation:JSON.parse(fs.readFileSync(path.join(temp,'dom-validation.json'),'utf8'))},null,2)+'\n');
   await page.emulateMedia({media:'screen'});
   await page.screenshot({path:path.join(temp,'html-desktop.png')});
-  await page.locator('.cover-page').screenshot({path:path.join(temp,'cover-screen.png')});
+  await page.locator('#cover').screenshot({path:path.join(temp,'cover-screen.png')});
   await page.setViewportSize({width:390,height:844});
   await page.screenshot({path:path.join(temp,'html-mobile.png')});
   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)) throw new Error('Mobile layout overflows horizontally.');

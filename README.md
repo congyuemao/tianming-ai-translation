@@ -14,9 +14,9 @@ This repository keeps the source PDF, chapter-level Markdown drafts, Codex polis
 
 [下载 PDF](dist/天命_马克思与毛泽东在现代中国.pdf) · [HTML 阅读版](dist/mandate_of_heaven_zh.html) · [构建记录](dist/build-info.json)
 
-2026 年 11 月 27 日修订：334 页，160 × 230 mm 开本，配色与字体沿用前版。全书由 Claude 对照英文重新润色并经三道独立复核（见下文），书前新增[译者说明](each_chapter/000_translator_note.md)，引文核查同步至[第四十六轮](reference%20check/2026-11-15-round46.md)。24 个章节文件、669 条章末注释（含校注和译注）及 42 处“原文待核”标记，嵌入字体已补齐新增汉字。
+2026 年 12 月 8 日修订：335 页，160 × 230 mm 开本。封面重新设计，改用1957年钢厂浇铸的历史照片（红黑双色调），并新增封底（照片来源见 [tools/cover/README.md](tools/cover/README.md)）。本版经全文校订（记录见 [logs/review/2026-12-08-proofread/](logs/review/2026-12-08-proofread/README.md)），引文核查同步至[第五十轮](reference%20check/2026-12-08-round50.md)。24 个章节文件、679 条章末注释（含校注和译注）及 32 处“原文待核”标记。
 
-The modern edition includes a new geometric cover, a compact linked contents page, 27 PDF bookmarks, and linked endnotes. The HTML embeds its fonts and supports both desktop and mobile reading. Download the HTML to read it; GitHub's file page displays its source.
+The modern edition includes a photographic cover and back cover, a compact linked contents page, 27 PDF bookmarks, and linked endnotes. The HTML embeds its fonts and supports both desktop and mobile reading. Download the HTML to read it; GitHub's file page displays its source.
 
 生成时只显示一次章节标题。二级标题的中文数字序号后统一使用顿号。HTML 内嵌字体，可离线阅读；来源材料链接指向 GitHub 归档。
 
@@ -24,7 +24,7 @@ The modern edition includes a new geometric cover, a compact linked contents pag
 
 [下载阅读版 PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) · [构建记录](dist/build-info-reading.json)
 
-2026 年 11 月 27 日阅读版：264 页，与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
+2026 年 12 月 8 日阅读版：265 页（含封面、封底），与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
 
 ## Full-book Polish / 全书润色
 
