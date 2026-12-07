@@ -98,13 +98,13 @@
 
 党的许多说法都透着同样的古怪。工厂是工人的，这一点得有人告诉工人，因为光凭每天的亲身经历，他们怎么也看不出来。据党的指控，刘少奇主张给劳动者多付报酬，甚至付给他们劳动的全部价值。这活像社会主义运动早期那些反资本主义的梦想家。作者为此愤愤不平，竟用上了西方人也会用的比喻：工人要是把自己生产的东西全都消费掉，那就是“杀鸡取蛋”，这样就没有东西可以“建设社会主义”了。[46]
 
-将近二十年里，政权一直按资本额每年5%的比例，向中国从前的资本家支付利润。与此同时，它却竭力压低工资、增加产量、削减固定工，再用临时工和合同工稀释工人队伍。中央领导层里没有一个人质疑这种做法。劳动被当作一种要紧的生产要素，是“下金蛋的鸡”，而生产才是这个政权始终执迷的东西。尽管嘴上口口声声说着“工人阶级”，劳动从头到尾都被当作本质上被动的东西，当作商品。工人一有异议，就被说成恰恰是那些资本家的走卒，偏偏这些资本家，正是政权给足了好处、处处保护的那批人。工人的反抗有这么大的规模，不是因为受人操纵，也不是因为脑子里还莫名其妙地残存着什么坏思想。原因在于，政权为了追求生产，给他们加上了沉重的纪律。
+将近二十年里，政权一直按资本额每年5%的比例，向中国从前的资本家支付利润。[47]与此同时，它却竭力压低工资、增加产量、削减固定工，再用临时工和合同工稀释工人队伍。中央领导层里没有一个人质疑这种做法。劳动被当作一种要紧的生产要素，是“下金蛋的鸡”，而生产才是这个政权始终执迷的东西。尽管嘴上口口声声说着“工人阶级”，劳动从头到尾都被当作本质上被动的东西，当作商品。工人一有异议，就被说成恰恰是那些资本家的走卒，偏偏这些资本家，正是政权给足了好处、处处保护的那批人。工人的反抗有这么大的规模，不是因为受人操纵，也不是因为脑子里还莫名其妙地残存着什么坏思想。原因在于，政权为了追求生产，给他们加上了沉重的纪律。
 
 人民共和国工人的处境，同别的社会相比，有没有质的不同？从客观上说，是一样的，尽管宣传不一样。不管拿哪一条严肃的标准来量，1949年以来，或者1968年以来的共产党，都不能看作中国工人阶级的领导者或代表。在中国现代史上，中国工人一直是被摆布的对象，而不是历史的主人。
 
 ## 注释与引用
 
-1. *NCNA* Beijing, 28 December 1974, *SCMP* S770, 10 January 1974. 校注：原书注68如此。新华社电稿署1974年12月，所列SCMP译刊却署1974年1月，早于电稿，两处年月必有一误。未见SCMP原刊，照录未改。
+1. *NCNA* Beijing, 28 December 1974, *SCMP* S770, 10 January 1974. 校注：原书注69如此。新华社电稿署1974年12月，所列SCMP译刊却署1974年1月，早于电稿，两处年月必有一误。未见SCMP原刊，照录未改。
 2. 译注：此句为意译。原文直译为：“凡是觉得工作繁重的人，自动就成了‘资产阶级’，因为‘热爱劳动，是无产阶级和一切劳动人民固有的美德’。”
 3. *To idle and not to idle*, Hsiao Tung, PLA, *RMRB*, 13 January 1969, *SCMP* 4350, January 1969. 中文引文据[《“吃闲饭”和“不吃闲饭”》](https://cn.govopendata.com/renminribao/1969/01/13/4/)核校。
 4. *North-east heavy industrial workers go all out to produce more*, *NCNA* Shenyang, 1 May 1973.
@@ -130,12 +130,12 @@
 24. Report, *China News Summary*, 555, 19 February 1975.
 25. Reported, *Far Eastern Economic Review* 94/40, 1 October 1976, pp.89-90.
 26. *The essential distinction between two systems of distribution*, *Hung-ch’i* 7, 1 July 1972, *SCMM* 733-4, 3 July-8 August 1972, p.56. 中文引文据[上海沪东造船厂阀件车间小车四组《两种分配制度的本质区别：学习〈雇佣劳动与资本〉的一点体会》](https://www.bannedthought.net/China/Magazines/Hongqi/1972/Hongqi1972N7.pdf)核校，见原刊第46页（PDF第49页）。
-27. *Kuang-ming RB*, 19 May 1975, *SCMP* 75-23, 26 June 1975. 校注：原书第145页注90作1975年6月26日，第163页注144又把同日《光明日报》及同号SCMP记作1976年1月2—6日。两处不一致，未见原报和译刊，照录未改。引语的中文原话未见。
+27. *Kuang-ming RB*, 19 May 1975, *SCMP* 75-23, 26 June 1975. 校注：原书第145页注91作1975年6月26日，第163页注145又把同日《光明日报》及同号SCMP记作1976年1月2—6日。两处不一致，未见原报和译刊，照录未改。引语的中文原话未见。
 28. 详情参 *Some basic facts about China: ten questions and answers*, in *China Reconstructs*, Supplement, January 1974, p.91；关于访问后的更多细节，参 Joyce Kallgren, *Welfare and Chinese industrial workers: Post-Cultural Revolution Prospects and Problems*, unpublished paper, August 1976.
 29. 17 May 1917, *CW* 24, p.428；着重号为列宁原文所加。中文引文据《列宁全集》第30卷[《必将到来的灾难和不讲分寸的诺言》录文](https://www.marxists.org/chinese/lenin-cworks/30/032.htm)，该文载1917年5月16日和17日（公历29日和30日）《真理报》，加粗处为原文着重号。
 30. *CW* 26, pp.107-8. 中文引文据《列宁全集》第32卷[《布尔什维克能保持国家政权吗？》录文](https://www.marxists.org/chinese/lenin-cworks/32/037.htm)。校注：原书英文作 their peasant supporters（他们的农民拥护者），列宁原文是“可能有的拥护者”，英文版《列宁全集》也作 possible supporters，原书当是误引。正文依列宁原文。
 31. *Strictly implement Joint Production Committees*, *Ch’ang Chiang RB*, 29 May 1951.
-32. L’i Ch’un, *Why is it necessary to broaden the management of our enterprises?*, *Chung-Kuo kung-jen*, 6, 27 March 1957，转引自 Choh-ming Li, “Chinese Industry”, *CQ* 17, Jan-March 1964, pp.26-7. 校注：中文据李椿《为什么要扩大企业管理中的民主》恢复，见张刃选编《〈中国工人〉文选（1950—1960）》下卷，中国工人出版社，2024年，[第75页](../reference%20check/sources/LiChun-1957-Wenxuan-p75.jpg)至[第79页](../reference%20check/sources/LiChun-1957-Wenxuan-p79.jpg)，引语在[第76页](../reference%20check/sources/LiChun-1957-Wenxuan-p76.jpg)。文选篇末注“1957年3月《中国工人》第六期”，没有注日；1957年原刊未另核。原文批评一长制推行以后不少企业滋长了官僚主义，说解放初期建立的民主制度“逐渐流于形式”，接着说职工代表大会“慢慢变成了领导干部的讲台”，会上往往只听到“动员、动员”“保证、保证”，群众的意见得不到反映。原书和 Li 文的英文篇名都没有译出“民主”二字。原书的英文引语转引自 Choh-Ming Li 的文章，那篇文章实际题为“China’s Industrial Development, 1958–63”，载 *The China Quarterly* 第17期（1964年1—3月），第3—38页，原书所题“Chinese Industry”不是正式题名；引语见该文[第26页](../reference%20check/sources/Li-1964-p26.png)末至[第27页](../reference%20check/sources/Li-1964-p27.png)首，作“a mere vehicle for management and the Party committee to make speeches.”，注56列出处为《中国工人》第6期，1957年3月27日。中文的“领导干部”，Li 文译作“管理层和党委”，原书又改作“管理层和党的干部”，都是转述，正文照中文原句。
+32. L’i Ch’un, *Why is it necessary to broaden the management of our enterprises?*, *Chung-Kuo kung-jen*, 6, 27 March 1957，转引自 Choh-ming Li, “Chinese Industry”, *CQ* 17, Jan-March 1964, pp.26-7. 校注：中文据李椿《为什么要扩大企业管理中的民主》恢复，见张刃选编《〈中国工人〉文选（1950—1960）》下卷，中国工人出版社，2024年，[第75页](../reference%20check/sources/LiChun-1957-Wenxuan-p75.jpg)至[第79页](../reference%20check/sources/LiChun-1957-Wenxuan-p79.jpg)，引语在[第76页](../reference%20check/sources/LiChun-1957-Wenxuan-p76.jpg)。文选篇末注“1957年3月《中国工人》第六期”，没有注日；1957年原刊未另核。原文批评一长制推行以后不少企业滋长了官僚主义，说解放初期建立的民主制度“逐渐流于形式”，接着说职工代表大会“慢慢变成了领导干部的讲台”，会上往往只听到“动员、动员”“保证、保证”，群众的意见得不到反映。原书和 Li 文的英文篇名都没有译出“民主”二字。原书的英文引语转引自 Choh-Ming Li 的文章，那篇文章实际题为“China’s Industrial Development, 1958–63”，载 *The China Quarterly* 第17期（1964年1—3月），第3—38页，原书所题“Chinese Industry”不是正式题名；引语见该文[第26页](../reference%20check/sources/Li-1964-p26.png)末至[第27页](../reference%20check/sources/Li-1964-p27.png)首，作“a mere vehicle for management and the Party committee to make speeches.”，注57列出处为《中国工人》第6期，1957年3月27日。中文的“领导干部”，Li 文译作“管理层和党委”，原书又改作“管理层和党的干部”，都是转述，正文照中文原句。
 33. *RMRB*, 15 July 1969. 中文引文据[《严格遵守革命纪律》（1969-07-15）](https://cn.govopendata.com/renminribao/1969/07/15/1/)核校。
 34. *Grasp ideology systems and technique*, *RMRB*, 8 October 1971. 中文引文据[《抓思想 抓制度 抓技术：无锡国棉二厂提高产品质量的调查》（1971-10-08）](https://cn.govopendata.com/renminribao/1971/10/08/3/)核校。
 35. *SWB* 4964/BII/9, 25 July 1975；着重号为作者所加。校注：已核[BBC FE/4964/BII/9扫描](../reference%20check/sources/BBC-SWB-FE4964-BII9-1975-07-25.pdf)及[第10页顶部的续文](../reference%20check/sources/BBC-SWB-FE4964-BII10-1975-07-25.pdf)。该条题为“Workers’ Management Groups Reinstated in a Shanghai Factory”，来源为上海市台1975年7月18日0700 GMT广播，报道对象是 Shanghai watch and clock parts factory（上海一家钟表零件厂）。首段与原书引句对应，后文明说由工厂党委挑选工人参与管理。BBC所载是带引文的摘要；引文据原书英文译出，不是中文广播原话。“挑选”加粗，对应原书 selected 的斜体。扫描页眉日期残损，刊日据原注。另见[英文摘句及对照](../reference%20check/sources/BBC-FE4964-Shanghai-1975-comparison.md)。
@@ -150,3 +150,4 @@
 44. 校注：本段四处引语据原书英文译出，已与BBC《世界广播摘要》（SWB）FE/4967/BII/4（1975年7月29日）“Production Problems in Hangchow Factories: PLA’s Help”第(i)则核对，来源为浙江省台1975年7月21日0400 GMT广播，见[英文记录](../reference%20check/sources/BBC-SWB-FE4967-BII4-1975-07-29.pdf)。BBC说司机是晚上回来接送上夜班的工人，原书简写为“drive the night shift”，正文照原书译出。中文不是广播原稿。原书此处无注。
 45. 译注：此句为意译。原文直译为：“这个问题的言外之意，干部们没有察觉：有权选择谁当主人的人，自己才是主人。”
 46. *The essential distinction*, op. cit.（见注26）, p.59. 中文引文据[上海沪东造船厂阀件车间小车四组《两种分配制度的本质区别：学习〈雇佣劳动与资本〉的一点体会》](https://www.bannedthought.net/China/Magazines/Hongqi/1972/Hongqi1972N7.pdf)核校，见原刊第48页（PDF第51页）。原刊作“杀鸡取蛋”，不作“杀鸡取卵”。
+47. 校注：原书此处没有注。公私合营后付给私股的“定息”，年息5厘，从1956年1月1日算起，原定七年，1962年又延长三年，名义上共十年（[网易号文章](https://www.163.com/dy/article/HNB3505R0519O1MP.html)），实际上文化大革命开始后就停发了。原书说将近二十年，与此不合，正文照原书译出。
