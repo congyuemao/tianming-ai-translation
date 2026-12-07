@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "6614f71f20fb71511bebb6982de830be0ca108ba",
+  "sourceCommit": "326ca1dd8e31751c08498e6f4e3314ecd3432076",
   "buildDate": "2026-12-08",
   "edition": "reading",
   "citationAudit": {
@@ -18,7 +18,7 @@
       "number": "",
       "chapterNumber": null,
       "kind": "frontmatter",
-      "sha256": "d5d610e2cb621493abbfba303aa90276ab6c629cf1f2f8d07180189c67df282b"
+      "sha256": "f26f915d57658ec5d554de44d37f48d935713b852d08c4538dc31bb8c7c87850"
     },
     {
       "file": "01_1978_preface.md",
@@ -38,7 +38,7 @@
       "number": "",
       "chapterNumber": null,
       "kind": "frontmatter",
-      "sha256": "cdb1a4e935315678fa684d5b896076503067add47e17376de03259d192c1a9d8"
+      "sha256": "ac09542a949b56962a24d3e1b9718c4f62e641384dfd975f1df1e93228a674bb"
     },
     {
       "file": "02_ch01_workers_revolution.md",
@@ -48,7 +48,7 @@
       "number": "第1章",
       "chapterNumber": 1,
       "kind": "chapter",
-      "sha256": "3c0acde522584baa80e689c73273ce7419164ee671f4add33e69125af8ff8851"
+      "sha256": "031952f52f558b4817c010d42da57e062abcfacdcbe3983f6a4daef70d372ae6"
     },
     {
       "file": "03_ch02_from_defeat_to_victory.md",
@@ -58,7 +58,7 @@
       "number": "第2章",
       "chapterNumber": 2,
       "kind": "chapter",
-      "sha256": "f7ccc152a74f8863e76f93f3356ef7691d767a1cca4fb02fbbe8df3ee365c000"
+      "sha256": "9a6d8b0da5a35a2987911db3940d1b0b6f861284574964ae53cc6f0f26d41585"
     },
     {
       "file": "04_ch03_first_phase.md",
@@ -68,7 +68,7 @@
       "number": "第3章",
       "chapterNumber": 3,
       "kind": "chapter",
-      "sha256": "1ae485c05021ff3d2985c2963dd926432edb23754b6d76c0879ab0ee2341a6b4"
+      "sha256": "5f841b023d157d11bdef6b033c34aa280abbb487fd79037afec89a756c51f5a1"
     },
     {
       "file": "05_ch04_great_leap_forward_and_after.md",
@@ -78,7 +78,7 @@
       "number": "第4章",
       "chapterNumber": 4,
       "kind": "chapter",
-      "sha256": "b0a68d107180b54ddfa2face34f22d12dc6ac07ceb23e747f953bdf225c48777"
+      "sha256": "1920f8dffbb0e8e6988339a6596c6efde37f8cf42333908264c8d1fd742f20e5"
     },
     {
       "file": "06_ch05_cultural_revolution.md",
@@ -88,7 +88,7 @@
       "number": "第5章",
       "chapterNumber": 5,
       "kind": "chapter",
-      "sha256": "a9ed83d8a8d70af8e579c00125758611277eb11e7925a9824ae95cd86dca02bf"
+      "sha256": "442733e399b0b47e0127e039dd3438f67b46d3a972d8627df66028e0725bf848"
     },
     {
       "file": "07_ch06_after_cultural_revolution.md",
@@ -98,7 +98,7 @@
       "number": "第6章",
       "chapterNumber": 6,
       "kind": "chapter",
-      "sha256": "ba021538b08bab2906c78099eccd5205f2134fe657aa04e14480aee82f6f5686"
+      "sha256": "b44fbc055b00c6a2096aa55679363554fd37f66741376a7a3655513398ca605b"
     },
     {
       "file": "08_ch07_workers_in_1950s.md",
@@ -108,7 +108,7 @@
       "number": "第7章",
       "chapterNumber": 7,
       "kind": "chapter",
-      "sha256": "e4d87bfd4795413711f4161ee741ebcf42fc8eb4f8e6516361a10faa1dc0892f"
+      "sha256": "184f0b4a413206c316b6b7f5ee835196017c4e5e87ad6b0e0ec820e20bb9a9d8"
     },
     {
       "file": "09_ch08_temporary_contract_labour.md",
@@ -118,7 +118,7 @@
       "number": "第8章",
       "chapterNumber": 8,
       "kind": "chapter",
-      "sha256": "c69985f5bd50b8968693e222dfb7735cee0612322c2d40eb7a2a27bff7557a9b"
+      "sha256": "634c166ea549c9f198406668fe3c53fd5934cec0524362a64b0493c4cf0e8bcb"
     },
     {
       "file": "10_ch09_working_class_after_cultural_revolution.md",
@@ -128,7 +128,7 @@
       "number": "第9章",
       "chapterNumber": 9,
       "kind": "chapter",
-      "sha256": "0bdd63a2be46b2212f14004e9b7a8054941ec4d834f3013a049fd0d72fa02e44"
+      "sha256": "03e0c55a8233fa37077ddd7d4bc0c4208cbd5d2bdbe37eab131d3c721156b49c"
     },
     {
       "file": "11_ch10_peasants_in_prc.md",
@@ -138,7 +138,7 @@
       "number": "第10章",
       "chapterNumber": 10,
       "kind": "chapter",
-      "sha256": "528248a78bad4bc3c6e0e7345a6b480b934a2141d2ac608088bda48ce173fd9b"
+      "sha256": "63abb1ee05fa06b30b91cecc349caa26741b6e0cda1674f11ffc105df3f979c7"
     },
     {
       "file": "12_ch11_equality.md",
@@ -148,7 +148,7 @@
       "number": "第11章",
       "chapterNumber": 11,
       "kind": "chapter",
-      "sha256": "e9e1c4050021833a49c5a37de8e35dd2a79dfdf43f5f7a3aa79a96569a858c32"
+      "sha256": "4fbd10d51fb7abded22badcdd4cb93a87ae1fd16e97c188acda957a4cbc6408b"
     },
     {
       "file": "13_ch12_democracy.md",
@@ -158,7 +158,7 @@
       "number": "第12章",
       "chapterNumber": 12,
       "kind": "chapter",
-      "sha256": "2b616d84b563b37dab9a92a06cca5711cf0260e0818b8e0c41dd9d11bb4cb21e"
+      "sha256": "7f9f1b1580b4d147616f1cb074ad88c9fe259a9e21f179edfb7117497855acc1"
     },
     {
       "file": "14_ch13_national_independence.md",
@@ -168,7 +168,7 @@
       "number": "第13章",
       "chapterNumber": 13,
       "kind": "chapter",
-      "sha256": "11d81474d239d9b0f5ce5dc07d3f5229c0ad29705f4ce3e230616b41f93f1ebf"
+      "sha256": "813cb186008311b2c76fd5b42d199dac35301831305a9ce51e33748b9edff413"
     },
     {
       "file": "15_ch14_theory.md",
@@ -178,7 +178,7 @@
       "number": "第14章",
       "chapterNumber": 14,
       "kind": "chapter",
-      "sha256": "dc42c124ef1c38100b711faec1bd6c84ca74bc066fc27ca18d5835416ee89196"
+      "sha256": "2364fa1663164e8e716954c21abd281731f700d6f715feba839736d65dd4cf3a"
     },
     {
       "file": "16_ch15_foreign_policy.md",
@@ -188,7 +188,7 @@
       "number": "第15章",
       "chapterNumber": 15,
       "kind": "chapter",
-      "sha256": "45f9f2fae74fa5efb3aaf738c0c80d9e68539351bf3146de07ca2d9563e08acc"
+      "sha256": "32dbb4eeaa5d6fded2f4eb09684d0ffbe001bd0a29cced0d901636e926b31d27"
     },
     {
       "file": "17_ch16_mao_zedong_thought_abroad.md",
@@ -198,7 +198,7 @@
       "number": "第16章",
       "chapterNumber": 16,
       "kind": "chapter",
-      "sha256": "4cf3e089576f234e78256ed9f7a02cf988b30c3593fafdc6489591ce175e585b"
+      "sha256": "6ad1a4093e60b3b41805e20b82479f6acf22a54d3acfecceee31e1a609f22412"
     },
     {
       "file": "18_ch17_modern_capitalism_bourgeois_revolution.md",
@@ -208,7 +208,7 @@
       "number": "第17章",
       "chapterNumber": 17,
       "kind": "chapter",
-      "sha256": "4e5f1856984b5fa373cef43f4f31967b243d211be949925306854b73e440da90"
+      "sha256": "3a41edb8fc8037d89db1bb54723f02c61f96e470f4916be2aeb903b508fe07c8"
     },
     {
       "file": "19_ch18_soviet_union_new_class.md",
@@ -218,7 +218,7 @@
       "number": "第18章",
       "chapterNumber": 18,
       "kind": "chapter",
-      "sha256": "0844016d2ae8af7f20c3f717aa2da4e8e1cee423b08663d7eb32980eadc82d39"
+      "sha256": "4619923c1f3d5b4f2ed098ebf4e15995205c91ff92ad9c258ce817ed5a44e83b"
     },
     {
       "file": "20_ch19_mao_zedong_thought.md",
@@ -228,7 +228,7 @@
       "number": "第19章",
       "chapterNumber": 19,
       "kind": "chapter",
-      "sha256": "4b2b76e058206020c46ff2b37d05c0ae54b90c9d1ac93a51e88305a2d0800e6a"
+      "sha256": "2a53837f966242c6daccc2768ee9cb9a0de33ba81d7a4f45f731e9b2a81139ea"
     },
     {
       "file": "21_retrospect.md",
@@ -238,11 +238,11 @@
       "number": "",
       "chapterNumber": null,
       "kind": "chapter",
-      "sha256": "90d19313905c33e58d93978aa9a93829332da81b00f9cdbac2ba70ad6bff6218"
+      "sha256": "c405456334d5680cc52496472193714b6b209ac6abb97aa58596899a2706b1b3"
     }
   ],
   "removedLeadingTitleEchoes": [],
-  "pageCount": 264,
+  "pageCount": 265,
   "format": "160 × 230 mm",
   "paginationStable": true,
   "validation": {
