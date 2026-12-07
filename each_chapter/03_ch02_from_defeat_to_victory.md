@@ -190,7 +190,7 @@
 
 20. Thirteenth Plenum, ECCI, December 1933, in Revolutionary China, Beijing, 1933, p.33。
 
-21. Communist International, 14/10, October 1937；另参见 Revolutionary Movements in the Colonial Countries, Seventh Congress, Communist International, New York, 1935, pp.15, 20-21 中建立“All-China United People’s Government of National Defence”的号召。
+21. Communist International, 14/10, October 1937；另参见 Revolutionary Movements in the Colonial Countries, Seventh Congress, Communist International, New York, 1935, pp.15, 20-21 中建立“All-China United People’s Government of National Defence”的号召。 校注：正文说的是1935年的表态，所列出处是1937年10月的《共产国际》，年份不合，照录。
 
 22. Random Notes on Red China, Cambridge, Mass., 1968, pp.56-7。
 
@@ -212,7 +212,7 @@
 
 31. Epstein, op. cit.。
 
-32. 参见 US Relations with China, US Department of State，收入 Strengthening the Forces of Freedom, Washington, 1950, pp.2378-80；以及 Yalta Papers, Hurley to Roosevelt, 14 January 1945, pp.346-51；二者均转引自 John Gittings, The Origins of Chinese Foreign Policy, in D. Horowitz (ed.), Containment and Revolution, London, 1967, p.182ff.。
+32. 参见 US Relations with China, US Department of State，收入 Strengthening the Forces of Freedom, Washington, 1950, pp.2378-80；以及 Yalta Papers, Hurley to Roosevelt, 14 January 1945, pp.346-51；二者均转引自 John Gittings, The Origins of Chinese Foreign Policy, in D. Horowitz (ed.), Containment and Revolution, London, 1967, p.182ff.。 校注：美军观察组（俗称迪克西使团）首批人员1944年7月22日抵达延安（见外交部[《中国共产党对外交往100个故事》](https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/gmqtjygml/202208/t20220824_10750359.shtml)），原书作6月，正文照原书译出。
 
 33. 译注：此句为意译。原文直译为：“蒋以令人叹为观止的厚颜威胁华盛顿说，如果美国用军事援助逼国民党同共产党联合，他就转向苏联求援”。
 

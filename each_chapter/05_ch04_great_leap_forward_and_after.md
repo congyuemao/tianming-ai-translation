@@ -132,7 +132,7 @@
 
 28. Bo Yibo, to Anna Louise Strong, Letter from China, op. cit.。
 
-29. Sixth Plenum, Seventh Central Committee, September 1955, in Miscellany I, p.25。
+29. Sixth Plenum, Seventh Central Committee, September 1955, in Miscellany I, p.25。 校注：七届六中全会（扩大）是1955年10月开的，毛泽东10月11日在会上作结论，见[《农业合作化的一场辩论和当前的阶级斗争》录文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19551011.htm)。原注作9月，照录。
 
 30. Mao, Enlarged Work Conference, 30 January 1962, in Mao Unrehearsed, pp.174-5。中文引文据[《在扩大的中央工作会议上的讲话》（1962年1月30日）](https://www.marxists.org/chinese/maozedong/1968/5-016.htm)核校，两段在原讲话中前后不相连。
 
