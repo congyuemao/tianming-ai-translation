@@ -2,7 +2,7 @@
 
 ## 正文与注释中使用的缩略语
 
-ACFTU：中华全国总工会（1953年以前称中华全国劳动总会）。
+ACFTU：中华全国总工会（1953年以前英文名作 All-China Federation of Labour）。
 
 CB：Current Background，美国驻香港总领事馆编译发行的中国政府或党的正式文件译文。
 
@@ -96,7 +96,7 @@ Selected Works of Mao Tse-tung, Vol. IV, Beijing, 1961（据北京1960年第一�
 
 早于这些版本的毛泽东单篇著作，引文来源在正文中注明，包括：
 
-A Documentary History of Chinese Communism, edited by Conrad Brandt, Benjamin Schwartz and John H. Fairbank, New York, 1967。文中简称 A Documentary History。
+A Documentary History of Chinese Communism, edited by Conrad Brandt, Benjamin Schwartz and John K. Fairbank, New York, 1967。文中简称 A Documentary History。
 
 Mao’s China: Party Reform Documents, 1942-44, translated by Boyd Compton, London, 1952。
 
@@ -116,7 +116,7 @@ Mao Papers, Anthology and Bibliography, translated and edited by Jerome Ch’en,
 
 Selected Works of Mao Tse-tung, Vol. V, Beijing, 1977（收1949年至1957年的著作）出版太晚，本书未能用作资料来源。
 
-关于这些文献的讨论，参见 Schram 上引书导言；CQ 57, pp.156-65；John Gittings, The World and China, 1922-72, London, 1974, chs. XI and XII；以及 CQ 60, pp.750-66；或 Roderick McFarquhar, The Times, 5 Sept 1973。
+关于这些文献的讨论，参见 Schram 上引书导言；CQ 57, pp.156-65；John Gittings, The World and China, 1922-72, London, 1974, chs. XI and XII；以及 CQ 60, pp.750-66；或 Roderick MacFarquhar, The Times, 5 Sept 1973。[5]
 
 ## 引用与注释
 
@@ -126,5 +126,6 @@ Selected Works of Mao Tse-tung, Vol. V, Beijing, 1977（收1949年至1957年的�
 
 1. 校注：原书如此。1960年在伦敦创刊的 The China Quarterly 是一份新办的刊物；抗战前后另有一种同名英文刊物（1935年创刊，曾在重庆出版），二者并非一刊。本书所引 CQ 各期都是伦敦的 The China Quarterly。
 2. 校注：原书此条拼作 Renmin Ribau，下一条人民币拼作 Renminbau，都是排印之误，这里改正。
-3. 校注：原书如此。英国广播公司这份监听资料的正式名称是 Summary of World Broadcasts，本书第8章注19所引即用此名。
+3. 校注：原书如此。英国广播公司这份监听资料的正式名称是 Summary of World Broadcasts，本书第8章注20所引即用此名。
 4. 校注：原书此处年份作1965-71，有误。据该译集美国版[版权页](../reference%20check/sources/Schram-1974-US-copyright-contents.png)所列英国版原书名，应作 Mao Tse-tung Unrehearsed: Talks and Letters, 1956-71；美国版题为 Chairman Mao Talks to the People（Pantheon Books，1974）。
+5. 校注：本节书目有几处原书印错，这里已改正：John K. Fairbank 原书作 John H. Fairbank，Roderick MacFarquhar 原书作 McFarquhar。另外，《毛泽东选集》英译第二、三卷署北京1956年，却说据1960年第二版中文本译出，两个年份自相矛盾，原书如此，未能核实。

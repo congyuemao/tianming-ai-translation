@@ -64,7 +64,7 @@
 
 中国共产党也跟着变了。它号召结成“下层统一战线”，反对国民党领导层，反对日本侵略。1932年4月，江西苏维埃对日宣战，这虽然只是个象征性的姿态，对民族主义舆论却意义重大。到1935年共产国际在莫斯科开第七次代表大会时，俄国领导层急着要建立新的联盟。毛不肯照办，尤其不愿接受其中的含义：党要放弃那些可能危及国民党社会基础的口号，特别是打击地主的口号。直到1936年7月，周恩来还能向埃德加·斯诺保证，任何真正的对日战争都会毁掉蒋介石。[22]当年12月，两位造反的国民党将领在西安扣押了蒋，俄国报刊骂他们是叛徒，毛却发电报向他们祝贺。[23]
 
-不过，党这次造反没持续多久。毛派周恩来到西安，促成蒋获释。第二年2月，党同意停止土地改革纲领，重新奉行孙中山的三民主义。总之，毛承诺说：“我们已经通过决议不没收富农的土地，如果他们愿意和我们共同抗日的话，我们并不拒绝与他们联合。不没收大小工商业者的财产与工厂，并保护他们的企业，帮助他们发展，以增加苏区抗日运动所必需的物质供给”
+不过，党这次造反没持续多久。毛派周恩来到西安，促成蒋获释。第二年2月，党同意停止土地改革纲领，重新奉行孙中山的三民主义。总之，毛承诺说：“我们已经通过决议不没收富农的土地，如果他们愿意和我们共同抗日的话，我们并不拒绝与他们联合。不没收大小工商业者的财产与工厂，并保护他们的企业，帮助他们发展，以增加苏区抗日运动所必需的物质供给”。
 
 此外，1927年的事件也被改写了，好突出“共产党与国民党光荣合作的历史”。[24]连蒋本人，这位昔日的“上海屠夫”，也被改头换面了一番：“中国共产党对蒋介石进行抗战的既定方针，寄予毫无保留的信任。除了蒋委员长，谁也不能领导这场战争。”[25]
 
@@ -190,7 +190,7 @@
 
 20. Thirteenth Plenum, ECCI, December 1933, in Revolutionary China, Beijing, 1933, p.33。
 
-21. Communist International, 14/10, October 1937；另参见 Revolutionary Movements in the Colonial Countries, Seventh Congress, Communist International, New York, 1935, pp.15, 20-21 中建立“All-China United People’s Government of National Defence”的号召。 校注：正文说的是1935年的表态，所列出处是1937年10月的《共产国际》，年份不合，照录。
+21. Communist International, 14/10, October 1937；另参见 Revolutionary Movements in the Colonial Countries, Seventh Congress, Communist International, New York, 1935, pp.15, 20-21 中建立“All-China United People’s Government of National Defence”的号召。校注：正文说的是1935年的表态，所列出处是1937年10月的《共产国际》，年份不合，照录。
 
 22. Random Notes on Red China, Cambridge, Mass., 1968, pp.56-7。
 
@@ -212,7 +212,7 @@
 
 31. Epstein, op. cit.。
 
-32. 参见 US Relations with China, US Department of State，收入 Strengthening the Forces of Freedom, Washington, 1950, pp.2378-80；以及 Yalta Papers, Hurley to Roosevelt, 14 January 1945, pp.346-51；二者均转引自 John Gittings, The Origins of Chinese Foreign Policy, in D. Horowitz (ed.), Containment and Revolution, London, 1967, p.182ff.。 校注：美军观察组（俗称迪克西使团）首批人员1944年7月22日抵达延安（见外交部[《中国共产党对外交往100个故事》](https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/gmqtjygml/202208/t20220824_10750359.shtml)），原书作6月，正文照原书译出。
+32. 参见 US Relations with China, US Department of State，收入 Strengthening the Forces of Freedom, Washington, 1950, pp.2378-80；以及 Yalta Papers, Hurley to Roosevelt, 14 January 1945, pp.346-51；二者均转引自 John Gittings, The Origins of Chinese Foreign Policy, in D. Horowitz (ed.), Containment and Revolution, London, 1967, p.182ff.。校注：美军观察组（俗称迪克西使团）首批人员1944年7月22日抵达延安（见外交部[《中国共产党对外交往100个故事》](https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/gmqtjygml/202208/t20220824_10750359.shtml)），原书作6月，正文照原书译出。
 
 33. 译注：此句为意译。原文直译为：“蒋以令人叹为观止的厚颜威胁华盛顿说，如果美国用军事援助逼国民党同共产党联合，他就转向苏联求援”。
 
@@ -256,7 +256,7 @@
 
 53. Some problems in land reform, 12 January 1948，转引自 Chao Kuo-chün, op. cit., p.84。译注：此句为意译。原文直译为：“这部土地法出台才三个月，党的领导人任弼时就要求停止重新分配土地，直到农民受到适当的教育为止”。
 
-54. Correct the “Left” errors in land reform propaganda, 11 February 1948, SW IV, p.197；关于保护地主在城市的利益，另参见同上，p.203。校注：中文据《纠正土地改革宣传中的“左”倾错误》（1948年2月11日）的[中文录文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19480211.htm)。原书把该文第三条和第一条的话前后拼接成一段引文，这里分段加引号，次序照原书。
+54. Correct the “Left” errors in land reform propaganda, 11 February 1948, SW IV, p.197；关于保护地主在城市的利益，另参见同上，p.203。校注：中文据《纠正土地改革宣传中的“左”倾错误》（1948年2月11日）的[中文录文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19480211.htm)。原书把该文第三条和第一条的话前后拼接成一段引文，这里分段加引号，次序照原书。原书说“六天以后”，所引毛文在1948年2月11日，同注53所记1月12日相隔一个月，正文照原书译出。
 
 55. Tactical problems of rural work, 24 May 1948, SW IV, pp.251, 255；另见 The work of land reform, 25 May 1948, 同上。校注：“一两年甚至三年”据《新解放区农村工作的策略问题》（1948年5月24日）的[中文录文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19480524.htm)；三个条件中引号内的一句据《一九四八年的土地改革工作和整党工作》（1948年5月25日）的[中文录文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19480525.htm)。
 

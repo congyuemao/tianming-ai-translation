@@ -58,7 +58,7 @@
 
 几套工资等级互相交叉，很难估计总的收入跨度。中国人通常只在自己的工作单位里衡量收入差距，不放到全国范围里去比。再者，政府不公布各组、各级各有多少人，所以没法拿中国的收入不平等同别国比较。
 
-尽管如此，我们还是逐一看看关于这五个群体的零星资料。第一，国家行政系统。1975年，三十级工资制的最高标准是每月400元，据邓小平说，全中国拿这个数的有100人左右。这个数字会误导人，因为它没有把高级职位附带的其他特权估算进去。比如，1968年1月，红卫兵报纸指称，高级部长出差在外可以领取最高相当于工资50%的特别津贴；没有证据表明这种做法已经停止。这个数字会误导人，还因为它没有包括中国所有的最高收入者。比如，据报道，1975年，上海京剧团团长Dan Fuying和主要演员之一Zhou Xin’gao主动要求把月薪从1000元降到300元。[23]至于全国还有多少月入400元以上的人没有主动要求降薪，那就不得而知了。付给资本家的利息是不是还在发，也不清楚；这笔利息在20世纪60年代初造成了极高的收入；一般认为已经停发，但官方并未宣布。资本家积累起来的财富，大概已经用某种方式作了处置，或者买了国家债券，或者资助了小本经营。如今大概在等级工资制之外带来收入。作家大概也还在领稿酬；红卫兵出版物列举过其中一些，有一笔给小说家巴金带来了20万元收入。[24]据说1972年中国政府聘用的外国专家，收入在300元到800元之间。[25]
+尽管如此，我们还是逐一看看关于这五个群体的零星资料。第一，国家行政系统。1975年，三十级工资制的最高标准是每月400元，据邓小平说，全中国拿这个数的有100人左右。这个数字会误导人，因为它没有把高级职位附带的其他特权估算进去。比如，1968年1月，红卫兵报纸指称，高级部长出差在外可以领取最高相当于工资50%的特别津贴；没有证据表明这种做法已经停止。这个数字会误导人，还因为它没有包括中国所有的最高收入者。比如，据报道，1975年，上海京剧团团长Dan Fuying和主要演员之一Zhou Xin’gao主动要求把月薪从1000元降到300元。[23]至于全国还有多少月入400元以上的人没有主动要求降薪，那就不得而知了。付给资本家的利息是不是还在发，也不清楚；这笔利息在20世纪60年代初造成了极高的收入；一般认为已经停发，但官方并未宣布。资本家积累起来的财富，大概已经用某种方式作了处置，或者买了国家债券，或者资助了小本经营。这些财富如今大概在等级工资制之外给他们带来收入。作家大概也还在领稿酬；红卫兵出版物列举过其中一些，有一笔给小说家巴金带来了20万元收入。[24]据说1972年中国政府聘用的外国专家，收入在300元到800元之间。[25]
 
 在400元以下，高级国家官员中还有一些零散的高收入。比如，据说南京天文台台长月薪330元。据说大学里的老教授月薪300元到360元，而大学教师的起薪接近工业平均工资，即50到60元。跨度为1比6，比英国大学正式薪级约1比4的跨度还宽。[26]个别部长可能拿得更多。1966年的一项研究说，某部部长月薪近400元，司局长200到250元，处长150到200元，科长45元，单这一个**中央**部委，跨度就约为1比10。[27]据说《人民日报》总编辑月薪200元，普通记者80元，跨度为1比2.5。
 
@@ -111,7 +111,7 @@
 7. 引自 Z. M. Chernilovsky, History of State and Law, Moscow, 1949；转引自 ibid., p.56。校注：这两句出自斯大林《和德国作家艾米尔·路德维希的谈话》（1931年12月13日），中文据[录文](https://www.marxists.org/chinese/stalin/mia-chinese-stalin-19311213.htm)。原书据二手转引，未注原始出处。
 8. 引自 D. I. Chernomordik, The economic policies of the USSR, Moscow, 1936, p.240；转引自 ibid., p.56。
 9. 引自 Cliff, Stalinist Russia, op. cit., p.57。
-10. 年度数字见 Stenographic Report, First Session, Supreme Soviet of the USSR, Moscow, 1948, pp.124, 205；转引自 ibid., p.60。
+10. 年度数字见 Stenographic Report, First Session, Supreme Soviet of the USSR, Moscow, 1948, pp.124, 205；转引自 ibid., p.60。校注：正文作“月薪”，本注作“年度数字”，原书即不一致，未能核定，照录。
 11. New York Times, 23 August 1943.
 12. 摘自 Janet Chapman, Wage variations in Soviet industry: the impact of the 1956-60 wage reform, Santa Monica, 1970, p.26。
 13. 根据 Essex University 的 Alastair McAuley 提供的数字；Malcolm Crawford, “Pay: has Russia a better answer?”, Sunday Times, London, 3 October 1976 引用。
@@ -123,7 +123,7 @@
 19. Value, Price and Profit, in SWI, p.337. 中文据《工资、价格和利润》[录文](https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1865-5.htm)。
 20. Critique of the Gotha Programme, in SWII, p.566. 中文据《哥达纲领批判》[录文](https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1875-4.htm)（用“资产阶级法权”的旧译本）核校。
 21. 校注：原书此处没有注。中文据维基文库所录[1975年政府工作报告](https://zh.wikisource.org/zh-hans/1975%E5%B9%B4%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%94%BF%E5%BA%9C%E5%B7%A5%E4%BD%9C%E6%8A%A5%E5%91%8A)核校。报告说这是“第二步”设想，是重申三届人大政府工作报告提出的目标。
-22. Howe 的估算，见 Wage patterns, op. cit., pp.40-41；其所据为中国官方资料。另一项估算称跨度为1比28，出自 Chung-yang Ts’ai-cheng fakui hui-pen，收入 Collection of the 1956 Central Financial Regulations, Beijing, 1957, pp.228-9；M. K. Whyte, “Inequality and Stratification in China”, CQ 64, December 1975, p.684 引用。
+22. Howe 的估算，见 Wage patterns, op. cit., pp.40-41；其所据为中国官方资料。另一项估算称跨度为1比28，出自 Chung-yang Ts’ai-cheng fakui hui-pen，收入 Collection of the 1956 Central Financial Regulations, Beijing, 1957, pp.228-9；M. K. Whyte, “Inequality and Stratification in China”, CQ 64, December 1975, p.684 引用。校注：正文“另一种估计是1比25.2”与本注所说1比28，原书即不一致，未能核定，照录。
 23. SWB 4949/BII/8 May 1975. 校注：Dan Fuying、Zhou Xin’gao 两人照原书拼音保留，中文名未能核实。旧译把后者译作周信芳，但周信芳的拼音是 Zhou Xinfang，而且他已于1975年3月去世，与同年5月的这则报道对不上，故不采用。
 24. Whyte, op. cit., p.732 引用。
 25. 报道见 New York Times, 17 Mar. 1972, p.10。
