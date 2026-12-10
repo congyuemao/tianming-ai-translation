@@ -4,7 +4,7 @@
 
 # 天命：马克思与毛泽东在现代中国
 
-**一本 1978 年的英文毛泽东研究名著，由 AI 译成中文，引文逐条回查原始出处。**
+**一本 1978 年从左翼立场审视毛泽东时代的英文著作，由 AI 译成中文，引文逐条回查原始出处。**
 
 *The Mandate of Heaven: Marx and Mao in Modern China* · Nigel Harris · 中文译本
 
