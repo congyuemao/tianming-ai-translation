@@ -1,129 +1,213 @@
-# Tianming AI Translation Project / 《天命》AI 自动翻译项目
+<div align="center">
 
-> Chinese translation workflow archive for Nigel Harris, *The Mandate of Heaven: Marx and Mao in Modern China*.
+<img src="docs/readme/cover.jpg" width="300" alt="《天命：马克思与毛泽东在现代中国》中译本封面：1957年钢厂浇铸的历史照片，红黑双色调">
+
+# 天命：马克思与毛泽东在现代中国
+
+**一本 1978 年的英文毛泽东研究名著，由 AI 译成中文，引文逐条回查原始出处。**
+
+*The Mandate of Heaven: Marx and Mao in Modern China* · Nigel Harris · 中文译本
+
+<p>
+<a href="dist/天命_马克思与毛泽东在现代中国.pdf"><img src="https://img.shields.io/badge/完整版_PDF-337_页-c0392b?style=for-the-badge" alt="完整版 PDF 337 页"></a>
+<a href="dist/天命_马克思与毛泽东在现代中国_阅读版.pdf"><img src="https://img.shields.io/badge/阅读版_PDF-266_页-1f2d3d?style=for-the-badge" alt="阅读版 PDF 266 页"></a>
+<a href="dist/mandate_of_heaven_zh.html"><img src="https://img.shields.io/badge/HTML-离线阅读-4a5a6a?style=for-the-badge" alt="HTML 离线阅读"></a>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/章末注释-679_条-555" alt="679 条注释">
+<img src="https://img.shields.io/badge/引文核查-50_轮-555" alt="50 轮引文核查">
+<img src="https://img.shields.io/badge/恢复中文原文-135_处-2e7d32" alt="135 处恢复中文原文">
+<img src="https://img.shields.io/badge/原文待核-32_处-b26a00" alt="32 处原文待核">
+<a href="https://github.com/congyuemao/tianming-ai-translation/stargazers"><img src="https://img.shields.io/github/stars/congyuemao/tianming-ai-translation?style=social" alt="GitHub stars"></a>
+</p>
+
+[直接下载](#-直接下载) · [这本书讲什么](#-这本书讲什么) · [这个译本有什么不同](#-这个译本有什么不同) · [怎么做出来的](#-怎么做出来的) · [自己构建](#-自己构建)
+
+</div>
+
+---
+
+> 中国共产党说，它领导着工人阶级；中国工人阶级又在一个实行无产阶级专政的国家里领导着农民。本书拿中国今天的现实，来检验这些说法。
 >
-> Nigel Harris《天命：马克思与毛泽东在现代中国》中文翻译流程归档。
+> —— 1978 年版序言
 
-This repository keeps the source PDF, chapter-level Markdown drafts, Codex polishing skill, build scripts, and generated PDF/HTML outputs used in the translation project.
+## 📥 直接下载
 
-本仓库保存该翻译项目使用的原始 PDF、逐章 Markdown 草稿、Codex 润色校对 skill、排版脚本，以及生成后的 PDF/HTML 成品。
+| 版本 | 内容 | 页数 | 下载 |
+| --- | --- | --- | --- |
+| **完整版** | 封面、目录、译者说明、两篇序言、19 章正文、回顾、679 条章末注释（含校注、译注）、封底；27 个 PDF 书签，注号可点击跳转 | 337 | [PDF](dist/天命_马克思与毛泽东在现代中国.pdf) |
+| **阅读版** | 正文与完整版完全相同，去掉注号、注释和“原文待核”标记，适合从头读到尾 | 266 | [PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) |
+| **HTML** | 内嵌字体，手机、电脑都能离线看（GitHub 页面只显示源码，请下载后打开） | — | [HTML](dist/mandate_of_heaven_zh.html) |
+| **Markdown** | 逐章中文稿，想改、想引用就看这里 | — | [`each_chapter/`](each_chapter/) |
 
-## Modern Edition / 现代排印版
+<div align="center">
+<img src="docs/readme/pages.jpg" width="900" alt="内页预览：目录、第1章开篇、章末注释">
+<br><sub>目录 · 第 1 章开篇 · 章末注释（160 × 230 mm 开本）</sub>
+</div>
 
-<img src="dist/cover.png" width="280" alt="《天命》新版封面：深墨蓝底色、暖白书名与朱砂红几何球体">
+## 📖 这本书讲什么
 
-[下载 PDF](dist/天命_马克思与毛泽东在现代中国.pdf) · [HTML 阅读版](dist/mandate_of_heaven_zh.html) · [构建记录](dist/build-info.json)
+奈杰尔·哈里斯（Nigel Harris）是英国经济学家、左翼学者。这本书写于毛泽东去世后不久，从 1921 年建党讲到 1970 年代末：
 
-2026 年 12 月 8 日修订：337 页，160 × 230 mm 开本。封面重新设计，改用1957年钢厂浇铸的历史照片（红黑双色调），并新增封底（照片来源见 [tools/cover/README.md](tools/cover/README.md)）。本版经全文校订（记录见 [logs/review/2026-12-08-proofread/](logs/review/2026-12-08-proofread/README.md)），此后按第三轮文风标准改写行文（第16—19章逐段重写），并对照英文做了总核对（记录见 [logs/review/2026-12-08-source-check/](logs/review/2026-12-08-source-check/README.md)），又通读中文改了病句（[logs/review/2026-12-08-zh-read/](logs/review/2026-12-08-zh-read/README.md)），单姓称呼一律改为全名，正文里的英文人名、企业名和政党缩写改为中文。引文核查同步至[第五十轮](reference%20check/2026-12-08-round50.md)。24 个章节文件、679 条章末注释（含校注和译注）及 32 处“原文待核”标记。
+- **前半部分是历史**：1920 年代的工人运动和大革命的失败，从农村包围城市到 1949 年，建国初期、大跃进、文化大革命和文革之后。
+- **中间是社会**：工人、临时工和合同工、农民、平等、民主，一章一章拿官方说法同统计、报刊和广播记录对照。
+- **后半部分是理论和对外关系**：民族独立、外交政策、毛泽东思想在印度、葡萄牙和西方的传播，以及它同苏联、同现代资本主义的关系。
 
-The modern edition includes a photographic cover and back cover, a compact linked contents page, 27 PDF bookmarks, and linked endnotes. The HTML embeds its fonts and supports both desktop and mobile reading. Download the HTML to read it; GitHub's file page displays its source.
+作者站在左翼立场批评毛泽东时代的中国，论证依据大量来自当时的中国报刊、广播和红卫兵材料。2015 年干草市场出版社（Haymarket Books）重印时，作者写了新序言。本译本据这个重印本译出。
 
-生成时只显示一次章节标题。二级标题的中文数字序号后统一使用顿号。HTML 内嵌字体，可离线阅读；来源材料链接指向 GitHub 归档。
+## ✨ 这个译本有什么不同
 
-## Reading Edition / 无引注阅读版
+**1. 引文回到原话，不是从英文转译回来的“二手中文”**
 
-[下载阅读版 PDF](dist/天命_马克思与毛泽东在现代中国_阅读版.pdf) · [构建记录](dist/build-info-reading.json)
+书里引了大量毛泽东著作、中央文件、《人民日报》《红旗》、地方广播。英文书里的这些话本来就是从中文译过去的，如果再从英文译回来，就会变成似是而非的“回译腔”。所以这个译本把 225 条中文来源的引文逐条回查：
 
-2026 年 12 月 10 日阅读版：266 页（含封面、封底），与完整版同一底稿，去掉全部注号、章末注释、“原文待核”标记和译者说明，正文与完整版相同。用 `READING=1 node tools/build_book_pdf.mjs` 生成。
+| 状态 | 数量 | 处理 |
+| --- | --- | --- |
+| ✅ 找到中文原文 | 135 | 正文换成原话，注释写明出处、版本、页码 |
+| 🔁 只找到英文记录（BBC《世界广播摘要》、美国政府的报刊译文等） | 58 | 据英文忠实译出，校注说明是回译 |
+| ⏳ 已检索、仍未找到 | 32 | 保留【原文待核】标记，不凭记忆编一句“像原话”的中文 |
 
-## Full-book Polish / 全书润色
+50 轮核查的报告、累计台账、原刊扫描页都在 [`reference check/`](reference%20check/README.md)。
 
-2026 年 11 月由 Claude 按 book-translation skill 接手，对照英文把全书重新润色一遍（决定记录见 [logs/decisions.md](logs/decisions.md)）：
+**2. 读起来像中文，不像翻译**
 
-- 面向普通中文读者去翻译腔，按中文骨架重写长从句；不改事实、立场和语气强度，不加防御性说法。
-- 润色前先建[成语俗语对照表](logs/成语俗语对照表.md)（616 条）和[讽刺反话对照表](logs/讽刺反话对照表.md)（412 条），经用户认可后照表执行；借用中文说法意译讽刺的地方，注中列出直译（“译注”）。
-- 改正原稿大量错译、漏译和增译（逐章记录见 [logs/polish/](logs/polish/)）；原书事实错误照原书译出，另加校注；作者着重（原书斜体）统一为加粗。
-- 三道独立复核：对照原文找改偏、终审实质错译并逐条核对不在台账里的马恩列斯毛等引文、中文通读校对（记录见 [logs/review/](logs/review/)）。核不到原文的引文一律改为据英文译出，不保留凭记忆写的中文。
-- `tools/polish_guard.py` 对比润色前版本，保证段落、注号和已恢复的中文原文引文不出错；仍待定的问题汇总在 [logs/polish/OPEN.md](logs/polish/OPEN.md)。
-- 随后由 Claude 亲手逐章重改行文（规则见 [logs/prose_rules.md](logs/prose_rules.md)），对照 GPT 原稿、上一版润色稿和英文，拆长从句、去翻译腔和括注，保留全部改错、注释和恢复的引文。按 `tools/style_lint.py` 统计，全书超过 45 字的长句，GPT 原稿 655 句，上一版润色稿 734 句，第一轮手改后 179 句，剩下的多是引文串联和名单罗列；括注从上一版的 469 处减到 50 处，留下的主要是外文缩写。2026 年 11 月 27 日起又以《卡尔·马克思的革命思想》《列宁传》两部译本为范例，整书第二遍重写行文，改成口语化的中文议论文笔调（规则见 logs/prose_rules.md“第二轮”），长句 207 句、括注 43 处。
+- 按中文语序重写长从句，先背景后动作，先条件后结论。
+- 单姓称呼一律补成全名（毛泽东、蒋介石、邓小平），外国人名、企业名、政党缩写都用中文。
+- 作者的讽刺和反话照意思译出，再在译注里附上直译，读者自己判断语气。
 
-2026 年 10 月 15 日的前一轮校读记录见[polish/2026-10-15.md](polish/2026-10-15.md)。
+**3. 不替作者改书**
 
-## Citation Audit / 引文核查进度
+- 原书的事实错误（日期、人名、刊期）照原书译出，另加校注说明。
+- 不加“当然”“客观地说”之类的防御性说法，不软化作者的立场。
+- 作者原书的斜体着重统一改为加粗。
 
-2026 年 11 月 15 日为[第四十六轮](reference%20check/2026-11-15-round46.md)（政策轮，不新增检索）：用户授权将“英文转引来源已核、中文原话未见”的条目按作者所引英文忠实译出、注明出处并撤标；第45轮记作“已落实”、实为按BBC等英文记录回译的条目也归入此类。固定225条现为 134 处已恢复中文原文、49 处据英文转引或英文记录译出、42 处已检索未落实（保留“原文待核”）。2026 年 12 月 8 日为[第四十七轮](reference%20check/2026-12-08-round47.md)：据用户购得的《〈中国工人〉文选（1950—1960）》下卷，恢复第九章注32 李椿《为什么要扩大企业管理中的民主》的原句，现为 135 处已恢复、49 处据英文译出、41 处保留“原文待核”。同日为[第四十八轮](reference%20check/2026-12-08-round48.md)：在 HathiTrust 公开全文本 SCMM 534 核到第八章注6 张何畏文章的英译，五处据英文译出撤标，现为 135 处已恢复、54 处据英文译出、36 处保留“原文待核”。随后[第四十九轮](reference%20check/2026-12-08-round49.md)在 JPRS 63925 核到第十章注41 的英译并撤标，现为 135、55、35 处。[第五十轮](reference%20check/2026-12-08-round50.md)又在 HathiTrust 公开的 FBIS Daily Report 核到三条广播和电讯的英文记录并撤标，现为 135、58、32 处。前45轮记录与原刊、页图见[引文核查目录](reference%20check/README.md)和[来源目录](reference%20check/sources/README.md)。
+**4. 每一步都留了记录，可以查**
 
-## Workflow / 工作流
+| 环节 | 记录 |
+| --- | --- |
+| 全书润色的决定 | [logs/decisions.md](logs/decisions.md) |
+| 行文规则（三轮） | [logs/prose_rules.md](logs/prose_rules.md) |
+| 成语俗语对照表（616 条）、讽刺反话对照表（412 条） | [logs/成语俗语对照表.md](logs/成语俗语对照表.md) · [logs/讽刺反话对照表.md](logs/讽刺反话对照表.md) |
+| 逐章润色记录 | [logs/polish/](logs/polish/) |
+| 独立复核：全文校订 73 处、对照英文改错译 14 处、中文通读改 61 处 | [logs/review/](logs/review/) |
+| 仍待决定的问题 | [logs/polish/OPEN.md](logs/polish/OPEN.md) |
 
-1. **PDF to Markdown / PDF 转 Markdown**
-   - Start from the source PDF.
-   - Extract or convert the book text into Markdown.
-   - Clean obvious extraction errors before chapter work begins.
-   - 以原始 PDF 为底本，将全文抽取或转换为 Markdown，并先清理明显的识别、换行和编码问题。
+## 🧰 怎么做出来的
 
-2. **Chapter Split / 章节拆分**
-   - Split the full Markdown into one file per preface, chapter, or afterword under `each_chapter/`.
-   - Use ASCII filenames for cross-platform stability, while keeping Chinese headings inside the files.
-   - 将全文按序言、章节和回顾拆分到 `each_chapter/`，文件名使用 ASCII，正文内部保留中文标题。
+```mermaid
+flowchart LR
+    A[原书 PDF] --> B[全文 Markdown<br>按章拆分]
+    B --> C[AI 初译]
+    C --> D[逐章对照英文润色]
+    D --> E[引文核查<br>50 轮]
+    E --> F[三轮行文重写]
+    F --> G[独立复核<br>英文对照 + 中文通读]
+    G --> H[排版<br>完整版 / 阅读版 / HTML]
+    E -. 找不到原文 .-> I["【原文待核】<br>如实标出"]
+```
 
-3. **Codex Translation Polish / Codex 润色校对**
-   - Use the local skill `skills/book-translation-polish/SKILL.md`.
-   - Compare each Chinese draft against the English source.
-   - Preserve every substantive claim, date, quotation, note, and citation.
-   - Naturalize the Chinese prose so it reads as fluent academic Chinese rather than literal English-shaped Chinese.
-   - 使用本地 `book-translation-polish` skill 逐章处理：对照英文原文，补足遗漏，统一注释编号，核查人名和引文，并把中文改写为更自然的学术表达。
+1. **原文整理**：原书 PDF 转成 Markdown，清理识别错误，按序言、章节、回顾拆成 24 个文件。
+2. **初译**：GPT 逐章初译。
+3. **润色**：先用本地的 Codex skill（[`skills/book-translation-polish/`](skills/book-translation-polish/SKILL.md)）对照英文逐章润色，2026 年 11 月起由 Claude 接手，对照英文把全书重新润色一遍，改正原稿的错译、漏译和增译。
+4. **引文核查**：用公开数据库、HathiTrust 全文本、《人民日报》《红旗》的录文和扫描本，以及购得的纸本文选，一条一条找原话。每一轮都写报告、更新台账。
+5. **行文重写**：三轮。第一轮拆长句，第二轮以《卡尔·马克思的革命思想》《列宁传》两部译本为范例改成口语化的议论文笔调，第三轮逐段对照英文重写句子骨架，要求平实，不刻意俏皮也不死板。
+6. **复核**：三道独立复核，最后一轮改完先对照英文查错译，再单独通读中文；复核只出报告，改动逐条人工确认后再落到稿子上。
+7. **排版**：[`tools/build_book_pdf.mjs`](tools/build_book_pdf.mjs) 把各章合成 HTML，用 Chrome/Edge 排版出 PDF，反复排到目录页码稳定；[`tools/pdf_finalize.py`](tools/pdf_finalize.py) 写书签和元数据。
 
-4. **Citation, Notes, and Quote Check / 注释与引文复核**
-   - Renumber notes from 1 in every standalone chapter file.
-   - Translate explanatory note prose into Chinese while preserving bibliographic metadata.
-   - For Mao Zedong, party documents, newspapers, and other Chinese-language originals, restore the original Chinese wording when reliably found.
-   - 每章注释从 1 重新编号；说明性注释译为中文，书目元数据保留英文；能找到中文原文的毛泽东、党史文件和报刊引文，尽量恢复原文。
-   - 用户于2026年10月16日明确批准：BBC英文记录与书中引文对应后，按书中措辞忠实回译并标明BBC出处，即视作落实；无需再取得中文原广播稿或录音。校注须说明回译性质，不称为中文原句恢复。
-   - Reports, cumulative ledgers, and source scans are indexed in [reference check/](reference%20check/README.md) / 历轮核查报告、累计台账及来源扫描见该目录。
+每次改动都跑 [`tools/polish_guard.py`](tools/polish_guard.py)，对比改前版本，确保段落、注号和已恢复的中文原文一个字都没被碰坏。
 
-5. **Human Review / 人工校对**
-   - Human proofreaders review difficult passages, terminology, quotation uncertainty, and stylistic consistency.
-   - Items marked as needing original-source verification are revisited manually.
-   - 人工校对负责复核疑难段落、术语、引文不确定处和整体风格一致性。
+<details>
+<summary><b>引文核查进度明细（第 46—50 轮）</b></summary>
 
-6. **Integration and PDF Build / 整合与 PDF 输出**
-   - `tools/build_book_pdf.mjs` collects the chapter Markdown files, renders HTML, creates pagination metadata, and generates a PDF draft.
-   - `tools/pdf_finalize.py` reads exact chapter destinations and finalizes PDF metadata and bookmarks while preserving links and embedded fonts.
-   - Generated outputs live in `dist/`.
-   - 汇总章节后，检查标题、正文、注释和待核标记；等待字体加载完毕，再反复排版至目录页码稳定。PDF 收尾保留原有链接与字体，成品位于 `dist/`。
+- **第 46 轮**（2026-11-15，政策轮）：用户授权把“英文转引来源已核、中文原话未见”的条目按作者所引英文译出、注明出处并撤标。225 条中 134 处已恢复、49 处据英文译出、42 处待核。
+- **第 47 轮**（2026-12-08）：据纸本《〈中国工人〉文选（1950—1960）》下卷恢复第 9 章注 32 李椿文章原句 → 135 / 49 / 41。
+- **第 48 轮**：在 HathiTrust 公开全文本 SCMM 534 核到第 8 章注 6 张何畏文章的英译 → 135 / 54 / 36。
+- **第 49 轮**：在 JPRS 63925 核到第 10 章注 41 的英译 → 135 / 55 / 35。
+- **第 50 轮**：在 HathiTrust 公开的 FBIS Daily Report 核到三条广播和电讯的英文记录 → 135 / 58 / 32。
 
-## Repository Layout / 仓库结构
+前 45 轮见 [引文核查目录](reference%20check/README.md) 和 [来源目录](reference%20check/sources/README.md)。2026 年 10 月 16 日起，BBC 英文记录与书中引文对应的，按书中措辞忠实回译并标明 BBC 出处，即视作落实；校注说明是回译，不称为恢复中文原句。
 
-- `each_chapter/` - chapter-level Markdown translation drafts / 逐章中文 Markdown 草稿
-- `reference check/` - citation-check reports, cumulative JSON ledgers, and source materials / 引文核查报告、累计JSON台账与来源材料
-- `polish/` - full-book editorial review and preservation checks / 全书润色校读记录与引文、段落保护校验
-- `skills/book-translation-polish/` - local Codex skill for translation polishing / 本项目使用的 Codex 翻译润色 skill
-- `tools/` - build and PDF finalization scripts / 构建与 PDF 收尾脚本
-- `dist/` - generated HTML, page-map data, table of contents data, and final PDF / 生成的 HTML、页码映射、目录数据和最终 PDF
-- `README.md` - bilingual project notes and workflow / 中英双语项目说明
+</details>
 
-## Build / 构建
+<details>
+<summary><b>封面与封底</b></summary>
 
-Requires Node.js 22+, Python 3, `marked`, `playwright`, `pypdf`, and Chrome/Edge or Playwright Chromium. The builder first uses project packages, then the Codex bundled runtime when available. Font subsets are included in `tools/fonts/`; no Windows font installation is needed for ordinary builds.
+<img src="docs/readme/back.jpg" width="260" align="right" alt="封底：1958年土高炉群的历史照片与1978年版序言摘句">
 
-普通环境先安装依赖。已配置 Codex 工作区运行时的环境可直接运行构建命令。
+封面用 1957 年钢厂浇铸的照片，封底用 1958 年大跃进时期的土高炉群，均出自《中国摄影艺术选集》（1959），据 Wikimedia Commons 所载公有领域图像做了红黑双色调处理。照片来源和处理方法见 [tools/cover/README.md](tools/cover/README.md)。
+
+封面源文件是 [`tools/cover.html`](tools/cover.html)，封底是 [`tools/back.html`](tools/back.html)，正文版式在 [`tools/book.css`](tools/book.css)。
+
+<br clear="right">
+</details>
+
+## 📂 仓库结构
+
+```text
+each_chapter/        逐章中文稿（改译文就改这里）
+dist/                成品：两份 PDF、HTML、目录和页码数据、构建记录
+reference check/     引文核查：各轮报告、累计台账、原刊扫描和页图
+logs/                决定记录、行文规则、对照表、润色和复核记录
+polish/              早期全书校读记录
+skills/              本项目用的 Codex 润色 skill
+tools/               构建、PDF 收尾、字体子集、校验脚本，封面封底
+docs/readme/         本页用到的图片
+```
+
+接手改稿前请先读 [工作规范.md](工作规范.md)。
+
+## 🔧 自己构建
+
+需要 Node.js 22+、Python 3，以及 Chrome、Edge 或 Playwright Chromium。字体子集已经放在 `tools/fonts/`，不用另装字体。
 
 ```powershell
 npm install
 python -m pip install -r requirements.txt
-# If Chrome/Edge is not installed:
-npx playwright install chromium
+npx playwright install chromium   # 没有 Chrome/Edge 时才需要
 ```
 
 ```powershell
-node tools/build_book_pdf.mjs
+node tools/build_book_pdf.mjs                 # 完整版
+$env:READING = "1"; node tools/build_book_pdf.mjs   # 阅读版
 ```
 
-- `BROWSER_PATH`：自定义 Chrome/Chromium/Edge 可执行文件位置。
-- `PYTHON`：Python 可执行文件位置；普通 Windows 环境可设为 `python`。
-- `BUILD_DATE`：覆盖排印日期，格式 `YYYY-MM-DD`；默认使用悉尼日期。
+可选的环境变量：
+
+- `BROWSER_PATH`：Chrome、Chromium 或 Edge 的位置。
+- `PYTHON`：Python 可执行文件，普通 Windows 环境设为 `python`。
+- `BUILD_DATE`：覆盖排印日期，格式 `YYYY-MM-DD`，默认用悉尼日期。
 - `NODE_PATH` / `CODEX_RUNTIME_DIR`：可选的依赖位置。
 
-Cover artwork is authored in `tools/cover.html`; typography and print/screen styles are in `tools/book.css`. To regenerate the README cover preview after a design change:
+`dist/build-info.json` 记录这次构建用的译稿提交、引文核查轮次和台账的 SHA-256、各章 SHA-256、页数和目录页码是否稳定。正文用到字体子集以外的字时，按 [字体说明](tools/fonts/README.md) 重新生成字体。
 
-```powershell
-pdftoppm -f 1 -l 1 -scale-to 1600 -singlefile -png "dist/天命_马克思与毛泽东在现代中国.pdf" dist/cover
-```
+## ❓ 常见问题
 
-中间 PDF 和预览保存在被 Git 忽略的 `tmp/pdfs/`。`dist/build-info.json` 记录译稿来源提交、核查轮次及台账 SHA-256、各章 SHA-256、被过滤的重复标题、构建日期与稳定页码结果。新增字体子集之外的字符时，按 [字体说明](tools/fonts/README.md) 重新生成字体。
+<details>
+<summary><b>全是 AI 翻的吗？靠得住吗？</b></summary>
 
-## Notes / 说明
+初译、润色和改写都是 AI 做的，但每一步都有约束：引文逐条回查原始出处，查不到就明说；每轮改写后都对照英文查错译、再通读中文；脚本保证段落和注号不丢。人能查的地方都留了记录。仍然建议把它当作“认真做过的工作稿”，引用时以原书和注释里给出的原始出处为准。
 
-This repository is a translation workflow archive. The original work remains the intellectual property of its author and rights holders.
+</details>
 
-本仓库是翻译工作流归档。原书版权归原作者及权利方所有。
+<details>
+<summary><b>【原文待核】是什么意思？</b></summary>
+
+这 32 处引文的中文原话没能找到（多是 1970 年代的地方广播、内部材料）。正文先据英文译出，加这个标记提醒读者。阅读版里不显示这个标记。
+
+</details>
+
+<details>
+<summary><b>发现错误怎么办？</b></summary>
+
+欢迎开 Issue 或直接提 PR，改 `each_chapter/` 里对应章节的 Markdown 即可。如果你能找到某条待核引文的中文原文，更是帮了大忙。
+
+</details>
+
+## 📜 说明
+
+本仓库是翻译工作流的归档，供学习和研究。原书版权归原作者及权利方所有。
+
+<div align="center">
+<sub>如果这个项目对你有用，点个 ⭐ 让更多人看到。</sub>
+</div>
