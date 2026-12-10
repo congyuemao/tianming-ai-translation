@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "326ca1dd8e31751c08498e6f4e3314ecd3432076",
-  "buildDate": "2026-12-08",
+  "sourceCommit": "80165f5851ef814f4d4a938077e5351f14591b53",
+  "buildDate": "2026-12-10",
   "edition": "reading",
   "citationAudit": {
     "round": 50,
@@ -18,7 +18,7 @@
       "number": "",
       "chapterNumber": null,
       "kind": "frontmatter",
-      "sha256": "f26f915d57658ec5d554de44d37f48d935713b852d08c4538dc31bb8c7c87850"
+      "sha256": "6c2d9f96d8e0df785869c15868900ac9e2cba67c8687c0154a3f2067e900767e"
     },
     {
       "file": "01_1978_preface.md",
@@ -48,7 +48,7 @@
       "number": "第1章",
       "chapterNumber": 1,
       "kind": "chapter",
-      "sha256": "031952f52f558b4817c010d42da57e062abcfacdcbe3983f6a4daef70d372ae6"
+      "sha256": "3429fa212a8d6485203fb8f5e305274cfcd793632ddfe286910ed34c03a31b7e"
     },
     {
       "file": "03_ch02_from_defeat_to_victory.md",
@@ -108,7 +108,7 @@
       "number": "第7章",
       "chapterNumber": 7,
       "kind": "chapter",
-      "sha256": "184f0b4a413206c316b6b7f5ee835196017c4e5e87ad6b0e0ec820e20bb9a9d8"
+      "sha256": "429251dd15bfa3fdd4695023eb4fb41216c20ef1f38a760c022d7c72bae1c883"
     },
     {
       "file": "09_ch08_temporary_contract_labour.md",
@@ -148,7 +148,7 @@
       "number": "第11章",
       "chapterNumber": 11,
       "kind": "chapter",
-      "sha256": "4fbd10d51fb7abded22badcdd4cb93a87ae1fd16e97c188acda957a4cbc6408b"
+      "sha256": "4dec3d8187def81fc49b9112a35343ffa488436fb0cc0cff4c96f93120b377bb"
     },
     {
       "file": "13_ch12_democracy.md",
@@ -168,7 +168,7 @@
       "number": "第13章",
       "chapterNumber": 13,
       "kind": "chapter",
-      "sha256": "813cb186008311b2c76fd5b42d199dac35301831305a9ce51e33748b9edff413"
+      "sha256": "9577aa8754fd03aa27709921ac307376c198ba3fdaf844acfe3361d3bae10634"
     },
     {
       "file": "15_ch14_theory.md",
@@ -188,7 +188,7 @@
       "number": "第15章",
       "chapterNumber": 15,
       "kind": "chapter",
-      "sha256": "32dbb4eeaa5d6fded2f4eb09684d0ffbe001bd0a29cced0d901636e926b31d27"
+      "sha256": "82a843f9e12209541da7164c4075088c81363f7b3266243f5e4497e8a50e6bcc"
     },
     {
       "file": "17_ch16_mao_zedong_thought_abroad.md",
@@ -198,7 +198,7 @@
       "number": "第16章",
       "chapterNumber": 16,
       "kind": "chapter",
-      "sha256": "6ad1a4093e60b3b41805e20b82479f6acf22a54d3acfecceee31e1a609f22412"
+      "sha256": "f19887ccfe5f9754b98bdc63a428433115820ef1cdd8fe146efdd09b6d43f048"
     },
     {
       "file": "18_ch17_modern_capitalism_bourgeois_revolution.md",
@@ -242,7 +242,7 @@
     }
   ],
   "removedLeadingTitleEchoes": [],
-  "pageCount": 265,
+  "pageCount": 266,
   "format": "160 × 230 mm",
   "paginationStable": true,
   "validation": {
