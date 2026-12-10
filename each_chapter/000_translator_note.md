@@ -1,6 +1,6 @@
 # 译者说明
 
-本书译自 Nigel Harris, *The Mandate of Heaven: Marx and Mao in Modern China*。原书1978年由伦敦 Quartet Books 出版，本译本据芝加哥 Haymarket Books 2015年重印本译出，书前收有作者为重印本写的序言。
+本书译自 Nigel Harris, *The Mandate of Heaven: Marx and Mao in Modern China*。原书1978年由伦敦四重奏出版社（Quartet Books）出版，本译本据芝加哥干草市场出版社（Haymarket Books）2015年重印本译出，书前收有作者为重印本写的序言。
 
 译文力求把作者的意思一分不少地交给中文读者，同时读来像中文写的书。英文长句按中文习惯拆开重组，作者的判断、语气和限定都照原样保留，不替作者缓和，也不替作者加重。作者笔下的反讽，大多照字面译出；少数借用中文现成说法意译的，都在注中列出直译，注明“译注”。原书用斜体表示的强调，中译本改用加粗。
 
